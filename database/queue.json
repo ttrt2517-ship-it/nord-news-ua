@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1795908959793.766,
+      "title": "Titusener deltar i demonstrasjon for EU i Georgia",
+      "slug": "titusener-deltar-i-demonstrasjon-for-eu-i-georgia",
+      "content": "Tilhengerne av opposisjonen i landet deltok lørdag i en demonstrasjon i hovedstaden Tbilisi, på toårsdagen for de store protestene mot at regjeringen la bort landets EU-søknad.\n\nOppfordringen til demonstrasjonen kom fra de fem opposisjonspartiene i Georgia som står i fare for å bli forbudt av myndighetene.\n\nTil tross for arrestasjoner, høye bøter og en stadig strengere lovgivning, har folk fortsatt å protestere i Georgia med krav om valg og om at arresterte demonstranter skal løslates.\n\nGeorgia\n\nGeorgia er eit land i Kaukasus og tidlegare Sovjet-republikk. . Russland har anerkjent to russiskdominerte regionar som sjølvstendige, Sør-Ossetia og Abkhasia. Styresmaktene har avgjort at dei vil utsetja forhandlingane om EU-medlemskap i fire år.",
+      "excerpt": "Tilhengerne av opposisjonen i landet deltok lørdag i en demonstrasjon i hovedstaden Tbilisi, på toårsdagen for de store protestene mot at regjeringen la bort landets EU-søknad.\n\nOppfordringen til demonstrasjonen kom fra de fem opposisjonspartiene i Georgia som står i fare for å bli forbudt av...",
+      "image": "https://images.unsplash.com/photo-1758030981001-e7569d63e074?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5MDg5NTl8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/titusener-deltar-i-demonstrasjon-for-eu-i-georgia-1.18090304",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-11-28T23:35:59.793Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1795908958019.254,
+      "title": "Jordskjelv i Los Angeles",
+      "slug": "jordskjelv-i-los-angeles",
+      "content": "Jordskjelvet hadde en styrke på 5 og kunne kjennes godt i området rundt Manhattan Beach. Folk ble advart om mulige etterskjelv.\n\nVideoer viser at skjelvet utløste bilalarmer flere steder i byen. Et passasjerfly fra Delta Air Lines måtte avbryte landingen akkurat da skjelvet skjedde.\n\nUSAs vestkyst, der flere av jordens tektoniske plater møtes, er stadig utsatt for jordskjelv, men de fleste er små og merkes knapt.\n\nDet siste alvorlige jordskjelvet i California var i Los Angeles i 1994, da flere titalls mennesker mistet livet, og tusener ble skadet.\n\nUSA\n\nFra 20. januar 2025 er Donald Trump igjen president i USA, hvor det bor mer enn 330 millioner mennesker fordelt på 50 stater.",
+      "excerpt": "Jordskjelvet hadde en styrke på 5 og kunne kjennes godt i området rundt Manhattan Beach. Folk ble advart om mulige etterskjelv.\n\nVideoer viser at skjelvet utløste bilalarmer flere steder i byen. Et passasjerfly fra Delta Air Lines måtte avbryte landingen akkurat da skjelvet skjedde.\n\nUSAs vestkyst...",
+      "image": "https://images.unsplash.com/photo-1599847740927-599426b94713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5MDg5NTd8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/jordskjelv-i-los-angeles-1.18090319",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-11-28T23:35:58.019Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1795908956071.8323,
+      "title": "Bil kjørte inn i bygning i Porsgrunn",
+      "slug": "bil-kjrte-inn-i-bygning-i-porsgrunn",
+      "content": "Nødetatene har rykket ut til Hovenga i Porsgrunn etter melding om at bil har kjørt inn i en bygning.\n\n– Det skal ikke være et bolighus, men en bod i tilknytning til et dagsenter på stedet. Politiet varsler eier og oppretter sak, opplyser operasjonsleder Victoria Hillveg i Sør-Øst politidistrikt.\n\n– Vi er i kontakt med en mann i 60-årene. Han mistenkes for kjøring i påvirket tilstand. og vil bli fremstilt for prøvetaking, opplyser Hillveg.\n\nPolitiet meldte om saken like over klokka 23 lørdag kveld.",
+      "excerpt": "Nødetatene har rykket ut til Hovenga i Porsgrunn etter melding om at bil har kjørt inn i en bygning.\n\n– Det skal ikke være et bolighus, men en bod i tilknytning til et dagsenter på stedet. Politiet varsler eier og oppretter sak, opplyser operasjonsleder Victoria Hillveg i Sør-Øst politidistrikt....",
+      "image": "https://images.unsplash.com/photo-1738574603764-bbe948d18fbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU5MDg5NTV8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/bil-kjorte-inn-i-bygning-i-porsgrunn-1.18090342",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-11-28T23:35:56.071Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1795888767604.2712,
       "title": "Demonstrasjoner i Albania",
       "slug": "demonstrasjoner-i-albania",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-11-23T19:55:42.466Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1795463740794.5571,
-      "title": "Estland benekter anklager om at Ukraina får bruke estisk luftrom til angrep mot Russland",
-      "slug": "estland-benekter-anklager-om-at-ukraina-fr-bruke-estisk-luft",
-      "content": "Russlands utenriksdepartement anklager Estland for å la Ukraina bruke estisk luftrom «i det stille» for å angripe russiske mål.\n\nMoskva hevder dette er provokasjoner som risikerer å utløse en åpen krig med Russland, ifølge en uttalelse gjengitt av nyhetsbyråene Reuters og AFP.\n\nKort tid senere kom svaret fra Estlands utenriksdepartement:\n\n– Estland har aldri tillatt, og kommer aldri til å tillate, at dets territorium blir brukt i militæroperasjoner mot et annet land, ifølge en uttalelse.\n\nI helgen ble et russisk skip angrepet i finskebukta. Finland sier Ukraina stod bak, men det er ikke bekreftet fra ukrainsk side.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
-      "excerpt": "Russlands utenriksdepartement anklager Estland for å la Ukraina bruke estisk luftrom «i det stille» for å angripe russiske mål.\n\nMoskva hevder dette er provokasjoner som risikerer å utløse en åpen krig med Russland, ifølge en uttalelse gjengitt av nyhetsbyråene Reuters og AFP.\n\nKort tid senere kom...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/estland-benekter-anklager-om-at-ukraina-far-bruke-estisk-luftrom-til-angrep-mot-russland-1.18087302",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-11-23T19:55:40.794Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1795463739222.4832,
-      "title": "Ruvernør i Murmansk pågrepet for underslag",
-      "slug": "ruvernr-i-murmansk-pgrepet-for-underslag",
-      "content": "Guvernøren i den nordlige delen av Murmansk i Russland mistenkes for å være involvert i en kriminell gruppe, ifølge nyhetsbyrået Reuters. Gruppa mistenkes for å ha underslått mer enn 39 millioner rubler (rundt 4,7 millioner kroner) fra offentlige midler.",
-      "excerpt": "Guvernøren i den nordlige delen av Murmansk i Russland mistenkes for å være involvert i en kriminell gruppe, ifølge nyhetsbyrået Reuters. Gruppa mistenkes for å ha underslått mer enn 39 millioner rubler (rundt 4,7 millioner kroner) fra offentlige midler.",
-      "image": "https://images.unsplash.com/photo-1624719634868-d2089cc2fd8f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU0NjM3Mzl8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/ruvernor-i-murmansk-pagrepet-for-underslag-1.18087391",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-11-23T19:55:39.222Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1795414820224.4219,
-      "title": "Førde: Person til sykehus etter knivhendelse",
-      "slug": "frde-person-til-sykehus-etter-knivhendelse",
-      "content": "En person ble fraktet til sykehus etter en voldshendelse i Førde søndag, opplyser Vest politidistrikt.\n\nPolitiet meldte klokken 18.39 at de hadde rykket ut til et slagsmål mellom to personer i Førde sentrum.\n\nDet er ikke kjent hva slags skader personen har fått. En person er pågrepet etter hendelsen.",
-      "excerpt": "En person ble fraktet til sykehus etter en voldshendelse i Førde søndag, opplyser Vest politidistrikt.\n\nPolitiet meldte klokken 18.39 at de hadde rykket ut til et slagsmål mellom to personer i Førde sentrum.\n\nDet er ikke kjent hva slags skader personen har fått. En person er pågrepet etter...",
-      "image": "https://images.unsplash.com/photo-1520769311170-3e7df0ea5a0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU0MTQ4MjB8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/forde_-person-til-sykehus-etter-knivhendelse-1.18086853",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-11-23T06:20:20.224Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4476,
+    "totalFetched": 4479,
     "totalPublished": 77,
-    "lastFetch": "2026-11-28T17:59:29.054Z",
+    "lastFetch": "2026-11-28T23:36:01.227Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
