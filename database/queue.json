@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1796593129933.7683,
+      "title": "KrF: Uaktuelt å hjelpe Støre",
+      "slug": "krf-uaktuelt-hjelpe-stre",
+      "content": "Arbeiderpartiet (Ap) kjemper mot klokka for å få med MDG på statsbudsjettet.\n\nDersom MDG sier nei til budsjettavtalen, kan KrF sikre flertall.\n\n– Det er uaktuelt for KrF å støtte budsjettavtalen som er utarbeidet av Arbeiderpartiet og de rødgrønne partiene, sier KrF-leder Dag-Inge Ulstein til NRK.\n\n– Budsjettet som ligger til grunn, er stikk i strid med det vi mener er riktig å prioritere nå.\n\nDermed må Ap trolig finne en løsning på rødgrønn side. MDG har krevd flere klimatiltak – men søndag beskrives avstanden mellom partiene som stor.\n\n– Det vi nå er vitne til, er et rødgrønt kaos, sier Ulstein.\n\n– Nå ser vi konsekvensene av en regjering som ikke har et parlamentarisk grunnlag med felles retning for landet.\n\nHer kan du lese om hvorfor statsministeren kan miste jobben på mandag.",
+      "excerpt": "Arbeiderpartiet (Ap) kjemper mot klokka for å få med MDG på statsbudsjettet.\n\nDersom MDG sier nei til budsjettavtalen, kan KrF sikre flertall.\n\n– Det er uaktuelt for KrF å støtte budsjettavtalen som er utarbeidet av Arbeiderpartiet og de rødgrønne partiene, sier KrF-leder Dag-Inge Ulstein til...",
+      "image": "https://images.unsplash.com/photo-1567120193025-5de032e4476a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY1OTMxMjl8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/krf_-uaktuelt-a-hjelpe-store-1.18093921",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-06T21:38:49.933Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1796593127921.0417,
+      "title": "Israel: Kan bli regjering uten Netanyahu",
+      "slug": "israel-kan-bli-regjering-uten-netanyahu",
+      "content": "Israels opposisjonsleder Gadi Eisenkot har gitt landets president beskjed om han har nok støtte til å danne en ny regjering.\n\nEisenkot lovet under valgkampen å samle Israel hvis han blir statsminister. Han har også gått til valg på at ultraortodokse jøder må avtjene militærtjeneste som alle andre.\n\nÅ få på plass en regjering uten Benjamin Netanyahu har vært et viktig mål for ham.\n\nIngen av sidene fikk flertall etter valget 27. oktober. Men nå har Eisenkot, som leder sentrum-høyrepartiet Yashar, varslet at parlamentet snart kan stemme over hans regjeringsforslag.\n\nIsrael har blitt stadig mer splittet i årene som Netanyahu har sittet med makten med støtte fra partier helt ytterst på høyresiden. Han har vært statsminister i en rekke perioder, den første gangen for 30 år siden.\n\nUnderveis har han blitt anklaget for korrupsjon og ikke minst for å ha oversett etterretning som kunne avverget det Hamas-ledede angrepet mot Sør-Israel 7. oktober 2023.",
+      "excerpt": "Israels opposisjonsleder Gadi Eisenkot har gitt landets president beskjed om han har nok støtte til å danne en ny regjering.\n\nEisenkot lovet under valgkampen å samle Israel hvis han blir statsminister. Han har også gått til valg på at ultraortodokse jøder må avtjene militærtjeneste som alle...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/israel_-kan-bli-regjering-uten-netanyahu-1.18093995",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-06T21:38:47.921Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1796593126069.8667,
+      "title": "USA: Jagerfly styrtet etter feil fra annet amerikansk fly",
+      "slug": "usa-jagerfly-styrtet-etter-feil-fra-annet-amerikansk-fly",
+      "content": "Fredag styrtet et amerikansk F-16 jagerfly nær Hormuzstredet i Midtøsten.\n\nFør det ble pilotens fly ha blitt feilaktig utpekt som mål av et annet amerikansk fly, ifølge USAs sentralkommando.\n\nMilitæret sier ingenting om hvorvidt jagerflyet ble skutt ned.\n\nPiloten skal være i god behold. Hendelsen skal etterforskes videre.\n\nUSA har vært i væpnet konflikt med Iran etter at de angrep landet i februar.",
+      "excerpt": "Fredag styrtet et amerikansk F-16 jagerfly nær Hormuzstredet i Midtøsten.\n\nFør det ble pilotens fly ha blitt feilaktig utpekt som mål av et annet amerikansk fly, ifølge USAs sentralkommando.\n\nMilitæret sier ingenting om hvorvidt jagerflyet ble skutt ned.\n\nPiloten skal være i god behold. Hendelsen...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/usa_-jagerfly-styrtet-etter-feil-fra-annet-amerikansk-fly-1.18094036",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-06T21:38:46.069Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1796561833715.1216,
       "title": "To hardt skadd etter utforkjøring i Telemark",
       "slug": "to-hardt-skadd-etter-utforkjring-i-telemark",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-11-28T09:54:10.397Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1795859647933.3782,
-      "title": "Lasteskip bordet utenfor Jemen",
-      "slug": "lasteskip-bordet-utenfor-jemen",
-      "content": "Væpnede menn har bordet og tatt kontroll over et lasteskip utenfor kysten av Jemen, opplyser britiske UKMTO.\n\nDe viser til opplysninger fra skipets kaptein. Hendelsen skjedde lørdag morgen.\n\nForeløpig er det ikke kjent hvem det er som har tatt kontroll over skipet.\n\nUKMTO er en organisasjon tilknyttet den britiske marinen som jobber med sjøfartssikkerhet.\n\nJemen\n\nDen blodige borgerkrigen i Jemen startet i 2014 da Houthi-geriljaen tok hovedstaden Sana. Det førte til at en koalisjon ledet av Saudi-Arabia intervenerte for å støtte den internasjonalt anerkjente regjeringen.",
-      "excerpt": "Væpnede menn har bordet og tatt kontroll over et lasteskip utenfor kysten av Jemen, opplyser britiske UKMTO.\n\nDe viser til opplysninger fra skipets kaptein. Hendelsen skjedde lørdag morgen.\n\nForeløpig er det ikke kjent hvem det er som har tatt kontroll over skipet.\n\nUKMTO er en organisasjon...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/lasteskip-bordet-utenfor-jemen-1.18090116",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-11-28T09:54:07.933Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1795859646357.2483,
-      "title": "Afghanistan: Minst sju drepne etter eksplosjon ved skole",
-      "slug": "afghanistan-minst-sju-drepne-etter-eksplosjon-ved-skole",
-      "content": "Minst sju elevar er drepne og opp mot 99 ande er såra etter ein eksplosjon ved ein skole i Kunar-provinsen i Afghanistan, opplyser afghanske styresmakter, ifølge Reuters.\n\nEin talsperson for regjeringa seier at dei undersøker om eksplosjonen kan ha oppstått i eit lager for eksplosiv som blir brukt av selskap som driv gruvedrift i området.",
-      "excerpt": "Minst sju elevar er drepne og opp mot 99 ande er såra etter ein eksplosjon ved ein skole i Kunar-provinsen i Afghanistan, opplyser afghanske styresmakter, ifølge Reuters.\n\nEin talsperson for regjeringa seier at dei undersøker om eksplosjonen kan ha oppstått i eit lager for eksplosiv som blir brukt...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/afghanistan_-minst-sju-drepne-etter-eksplosjon-ved-skole-1.18090131",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-11-28T09:54:06.357Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1795859644748.045,
-      "title": "Medier: Ordfører leder i lokalvalget i Taiwans hovedstad",
-      "slug": "medier-ordfrer-leder-i-lokalvalget-i-taiwans-hovedstad",
-      "content": "Den sittende ordføreren Chiang Wan-an leder i opptellingen etter lokalvalget i Taiwans hovedstad Taipei, ifølge medier på øya.\n\nChiang Wan-an tilhører Kuomintang-partiet som ønsker tettere bånd til Kina.\n\nI ordførervalget ble han utfordret av Puma Shen fra president Lai Ching-tes parti DPP.\n\nDet ble lørdag holdt lokalvalg over hele Taiwan, og stemmelokalene stengte på ettermiddagen lokal tid.\n\nRegjeringen i Kina anser Taiwan som en del av sitt territorium, men øya har i praksis fullt selvstyre.\n\nTaiwan\n\nVestlige land frykter at Kina kan ta Taiwan med militærmakt. Kina ser på Taiwan som sitt territorium. Taiwan har vært selvstyrt og atskilt fra Kina siden 1949. USA har tidligere sagt de vil forsvare Taiwan i tilfelle Kina angriper.",
-      "excerpt": "Den sittende ordføreren Chiang Wan-an leder i opptellingen etter lokalvalget i Taiwans hovedstad Taipei, ifølge medier på øya.\n\nChiang Wan-an tilhører Kuomintang-partiet som ønsker tettere bånd til Kina.\n\nI ordførervalget ble han utfordret av Puma Shen fra president Lai Ching-tes parti DPP.\n\nDet...",
-      "image": "https://images.unsplash.com/photo-1691055712477-7f4dea1c6faa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTU4NTk2NDR8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/medier_-ordforer-leder-i-lokalvalget-i-taiwans-hovedstad-1.18090134",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-11-28T09:54:04.748Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4519,
+    "totalFetched": 4522,
     "totalPublished": 77,
-    "lastFetch": "2026-12-06T12:57:15.194Z",
+    "lastFetch": "2026-12-06T21:38:51.733Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
