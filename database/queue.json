@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1796838121373.1953,
+      "title": "Prinsesse Dianas «hevnkjole» solgt for 57 millioner kroner, melder Sky News",
+      "slug": "prinsesse-dianas-hevnkjole-solgt-for-57-millioner-kroner-mel",
+      "content": "Avdøde prinsesse Dianas hevnkjole er solgt på auksjon for 5,8 millioner dollar, melder Sky News.\n\nAuksjonsfirmaet Sotheby’s i New York auksjonerte onsdag bort den svarte kjolen. Den er berømt og har fått sitt tilnavn fordi den britiske prinsesseen bar den i 1994, samme dag som hennes ektemann, nåværende kong Charles, offisielt innrømmet at han hadde vært utro.\n\nPrinsesse Diana\n\nDet er over 20 år siden prinsesse Diana døde i en bilulykke i Paris i 1997. 20-årsdagen ble markert i London og hennes sønner, prins Willliam og prins Harry innviet en minnehage ved den populære prinsessens hjem i Kensington Palace i London.",
+      "excerpt": "Avdøde prinsesse Dianas hevnkjole er solgt på auksjon for 5,8 millioner dollar, melder Sky News.\n\nAuksjonsfirmaet Sotheby’s i New York auksjonerte onsdag bort den svarte kjolen. Den er berømt og har fått sitt tilnavn fordi den britiske prinsesseen bar den i 1994, samme dag som hennes ektemann...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/prinsesse-dianas-_hevnkjole_-solgt-for-57-millioner-kroner_-melder-sky-news-1.18095278",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-09T17:42:01.373Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1796838119647.7805,
+      "title": "Ukraina-samtaler i gang i Brussel",
+      "slug": "ukrainasamtaler-i-gang-i-brussel",
+      "content": "Samtaler mellom Ukraina, USA og Europa er i gang i Brussel.\n\nSamtalene gjelder en videre fredsprosess for Ukraina. Det opplyser en kilde som kjenner prosessen til NRK.\n\nSamtalene er blant annet på militært nivå og handler om sikkerhetsordninger for Ukraina etter en eventuell våpenhvile.\n\nRussland deltar ikke i samtalene, mens Europa deltar med landene Tyskland, Frankrike, Storbritannia, Polen og Italia\n\nSamtalene foregår flere steder i Brussel, blant annet på Natos hovedkvarter\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
+      "excerpt": "Samtaler mellom Ukraina, USA og Europa er i gang i Brussel.\n\nSamtalene gjelder en videre fredsprosess for Ukraina. Det opplyser en kilde som kjenner prosessen til NRK.\n\nSamtalene er blant annet på militært nivå og handler om sikkerhetsordninger for Ukraina etter en eventuell våpenhvile.\n\nRussland...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/ukraina-samtaler-i-gang-i-brussel-1.18095314",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-09T17:41:59.648Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1796838117953.3887,
+      "title": "Minst åtte drept og 78 såret i et ukrainsk angrep i Russland, ifølge russiske myndigheter",
+      "slug": "minst-tte-drept-og-78-sret-i-et-ukrainsk-angrep-i-russland-i",
+      "content": "Minst åtte personer skal være drept i et ukrainsk missilangrep mot den sørrussiske byen Taganrog onsdag ettermidddag.\n\nDet skriver guvernør Jurij Sljusar i Rostov på Telegram.\n\n– Jeg kondolerer til ofrenes familier og venner. Jeg ønsker alle de skadde god bedring, skriver guvernøren.\n\n– Våre helsearbeidere handlet ekstremt raskt. Mange av de skadde fikk medisinsk behandling i løpet av de første minuttene, noe som reddet deres helse og liv, skriver han videre.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
+      "excerpt": "Minst åtte personer skal være drept i et ukrainsk missilangrep mot den sørrussiske byen Taganrog onsdag ettermidddag.\n\nDet skriver guvernør Jurij Sljusar i Rostov på Telegram.\n\n– Jeg kondolerer til ofrenes familier og venner. Jeg ønsker alle de skadde god bedring, skriver guvernøren.\n\n– Våre...",
+      "image": "https://images.unsplash.com/photo-1771418711120-0a09a59f07b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY4MzgxMTd8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/minst-atte-drept-og-78-saret-i-et-ukrainsk-angrep-i-russland_-ifolge-russiske-myndigheter-1.18095319",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-09T17:41:57.953Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1796786556223.6733,
       "title": "The Local invests in Belong Europe to help foreigners navigate immigration bureaucracy",
       "slug": "the-local-invests-in-belong-europe-to-help-foreigners-naviga",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-11-30T06:50:02.387Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1796021400680.3203,
-      "title": "Sveits lemper på reglene for våpeneksport",
-      "slug": "sveits-lemper-p-reglene-for-vpeneksport",
-      "content": "Nærmere 55 prosent av velgerne i Sveits stemte søndag ja til å lempe på landets strenge restriksjoner for våpeneksport til vestlige land.\n\nLovendringen gjelder 36 land, hovedsakelig europeiske og vestlige land med tilsvarende eksportkontroll som Sveits. Disse landene slipper nå å forplikte seg til ikke å videresende sveitsiske våpen og militært materiell til konfliktområder.\n\nDirekte våpenleveranser til krigførende land som Ukraina vil fortsatt være forbudt, ifølge NTB.",
-      "excerpt": "Nærmere 55 prosent av velgerne i Sveits stemte søndag ja til å lempe på landets strenge restriksjoner for våpeneksport til vestlige land.\n\nLovendringen gjelder 36 land, hovedsakelig europeiske og vestlige land med tilsvarende eksportkontroll som Sveits. Disse landene slipper nå å forplikte seg til...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/sveits-lemper-pa-reglene-for-vapeneksport-1.18090625",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-11-30T06:50:00.680Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1795995990469.077,
-      "title": "Valgdeltakelsen i Spania er den høyeste på 40 år",
-      "slug": "valgdeltakelsen-i-spania-er-den-hyeste-p-40-r",
-      "content": "Over 68 prosent av de stemmeberettigede har stemt i Spania søndag, to timer før lokalene stenger. Det er den høyeste valgdeltakelsen siden 1986.\n\nTallene er fra klokken 18, og overstiger valgdeltakelsen på 66 prosent fra valget i 2023.\n\nNår valglokalene stenger klokken 20, kommer valgdagsmålingene. De første resultatene er ventet klokken 21. De endelige resultatene av valget er ventet i løpet av noen timer etter det.",
-      "excerpt": "Over 68 prosent av de stemmeberettigede har stemt i Spania søndag, to timer før lokalene stenger. Det er den høyeste valgdeltakelsen siden 1986.\n\nTallene er fra klokken 18, og overstiger valgdeltakelsen på 66 prosent fra valget i 2023.\n\nNår valglokalene stenger klokken 20, kommer valgdagsmålingene....",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/valgdeltakelsen-i-spania-er-den-hoyeste-pa-40-ar-1.18090527",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-11-29T23:46:30.469Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1795995988757.4744,
-      "title": "Israel slipper internasjonal styrke inn i Gaza",
-      "slug": "israel-slipper-internasjonal-styrke-inn-i-gaza",
-      "content": "Israels sikkerhetskabinett har vedtatt å la en første pilotstyrke fra den internasjonale stabiliseringsstyrken (ISF) slippe inn på Gazastripen.\n\nDet opplyser det israelske utenriksdepartementet søndag kveld, ifølge Reuters.\n\nISF er en USA-ledet flernasjonal styrke som har fått mandat fra FNs sikkerhetsråd til å sikre våpenhvilen, beskytte sivile og bidra til å avvæpne Hamas på Gazastripen.\n\nISF får soldater fra blant annet Indonesia, Marokko, Kasakhstan, Kosovo og Albania, mens flere europeiske stormakter har valgt å stå utenfor.\n\nKrigen i Gaza\n\nKonflikten mellom Israel og Hamas eskalerte etter angrepet fra Hamas 7. oktober 2023. Siden har Israel ført krig mot Gaza, hvor Hamas regjerer. Over 65.000 palestinere er drept, og FN har slått alarm om katastrofal sult i Gaza.",
-      "excerpt": "Israels sikkerhetskabinett har vedtatt å la en første pilotstyrke fra den internasjonale stabiliseringsstyrken (ISF) slippe inn på Gazastripen.\n\nDet opplyser det israelske utenriksdepartementet søndag kveld, ifølge Reuters.\n\nISF er en USA-ledet flernasjonal styrke som har fått mandat fra FNs...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/israel-slipper-internasjonal-styrke-inn-i-gaza-1.18090465",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-11-29T23:46:28.757Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4535,
+    "totalFetched": 4538,
     "totalPublished": 77,
-    "lastFetch": "2026-12-09T03:22:37.224Z",
+    "lastFetch": "2026-12-09T17:42:03.199Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
