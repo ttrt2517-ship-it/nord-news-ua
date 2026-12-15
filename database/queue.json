@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1797309447626.3813,
+      "title": "17-åring skal stilles for retten som voksen etter T-banedrap i New York",
+      "slug": "17ring-skal-stilles-for-retten-som-voksen-etter-tbanedrap-i-",
+      "content": "En 17-åring risikerer livsvarig fengsel etter at en kinesisk kokk ble slått og sparket til døde på en T-banestasjon i New York i november.\n\n17-åringen nektet straffskyld for drap da han mandag møtte i retten i Brooklyn. Dommer Craig Walker besluttet at han skal stilles for retten som voksen.\n\n17-åringen og en gutt som var 12 år da angrepet fant sted, er anklaget for å ha jaget 42 år gamle Liang Jiecai ut av et T-banetog og deretter slått og sparket ham på perrongen.\n\nLiang fikk alvorlige hodeskader og døde på sykehus vel en uke senere. Drapet har vakt sterke reaksjoner i Asia og ført til demonstrasjoner i USA og Europa. skriver NTB.\n\nUSA\n\nFra 20. januar 2025 er Donald Trump igjen president i USA, hvor det bor mer enn 330 millioner mennesker fordelt på 50 stater.",
+      "excerpt": "En 17-åring risikerer livsvarig fengsel etter at en kinesisk kokk ble slått og sparket til døde på en T-banestasjon i New York i november.\n\n17-åringen nektet straffskyld for drap da han mandag møtte i retten i Brooklyn. Dommer Craig Walker besluttet at han skal stilles for retten som...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/17-aring-skal-stilles-for-retten-som-voksen-etter-t-banedrap-i-new-york-1.18096851",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-15T04:37:27.626Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1797309446154.6506,
+      "title": "EU-politikere vil ha Norge med i «Made in Europe»",
+      "slug": "eupolitikere-vil-ha-norge-med-i-made-in-europe",
+      "content": "Tre komiteer i EU-parlamentet vil likestille norsk industri med industrien i EU i en satsing som skal styrke europeiske bedrifter i konkurransen med Kina, skriver NTB.\n\nDe såkalte «Made in Europe»-reglene skal begrense ikke-europeiske selskapers tilgang til offentlige midler, og styrke næringer som bilindustrien og ren energi.\n\nIfølge nyhetsbyrået skal reglene omfatte EU-landene samt Efta-landene Norge, Island, Liechtenstein og Sveits.\n\nKina har tidligere varslet mottiltak dersom planene gjennomføres, og kinesiske myndigheter har omtalt dem som «systematisk diskriminering».\n\nHandelsavtaler og toll\n\nUSAs president Donald Trump annonserte 24. juli nye tollsatser for flere av verdens land. Tollsatsen på norske varer øker til 12,5 prosent, mens EU beholder tollsatsen på 10 prosent.",
+      "excerpt": "Tre komiteer i EU-parlamentet vil likestille norsk industri med industrien i EU i en satsing som skal styrke europeiske bedrifter i konkurransen med Kina, skriver NTB.\n\nDe såkalte «Made in Europe»-reglene skal begrense ikke-europeiske selskapers tilgang til offentlige midler, og styrke næringer som...",
+      "image": "https://images.unsplash.com/photo-1593378026083-64342ceb96f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczMDk0NDZ8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/eu-politikere-vil-ha-norge-med-i-_made-in-europe_-1.18096854",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-15T04:37:26.154Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1797309444601.5044,
+      "title": "Minst 50 fortsatt innesperret etter gruveeksplosjon i India",
+      "slug": "minst-50-fortsatt-innesperret-etter-gruveeksplosjon-i-india",
+      "content": "Minst 50 gruvearbeidere er tirsdag fortsatt innesperret i en kullgruve i delstaten Vest-Bengal øst i India, 36 timer etter en eksplosjon søndag kveld. Det opplyser myndighetene, ifølge Reuters.\n\nMinst én person er bekreftet omkommet i eksplosjonen.\n\nRedningsmannskaper sliter med å nå frem til de innesperrede.",
+      "excerpt": "Minst 50 gruvearbeidere er tirsdag fortsatt innesperret i en kullgruve i delstaten Vest-Bengal øst i India, 36 timer etter en eksplosjon søndag kveld. Det opplyser myndighetene, ifølge Reuters.\n\nMinst én person er bekreftet omkommet i eksplosjonen.\n\nRedningsmannskaper sliter med å nå frem til de...",
+      "image": "https://images.unsplash.com/photo-1582753799950-e73309a50b3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTczMDk0NDR8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/minst-50-fortsatt-innesperret-etter-gruveeksplosjon-i-india-1.18096856",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-15T04:37:24.602Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1797176442844.8193,
       "title": "Zelenskyj: Norge blir Ukrainas talerør på G20-toppmøtet",
       "slug": "zelenskyj-norge-blir-ukrainas-talerr-p-g20toppmtet",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-04T18:47:38.746Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1796410057197.3018,
-      "title": "Verdens økonomiske forum (WEF) utnevner Christine Lagarde til styreleder",
-      "slug": "verdens-konomiske-forum-wef-utnevner-christine-lagarde-til-s",
-      "content": "I oktober ble det kjent at Lagarde går av som sjef for Den europeiske sentralbanken 7. februar. Perioden hennes går egentlig ut i oktober.\n\nNorges tidligere utenriksminister Børge Brende gikk i februar av som WEF-sjef etter at det ble kjent at han har hatt kontakt med seksualforbryter Jeffrey Epstein. Han hadde ledet forumet siden 2017.\n\nWEF arrangerer en av verdens mest profilerte konferanser i Davos hver januar.",
-      "excerpt": "I oktober ble det kjent at Lagarde går av som sjef for Den europeiske sentralbanken 7. februar. Perioden hennes går egentlig ut i oktober.\n\nNorges tidligere utenriksminister Børge Brende gikk i februar av som WEF-sjef etter at det ble kjent at han har hatt kontakt med seksualforbryter Jeffrey...",
-      "image": "https://images.unsplash.com/photo-1750261346259-294f7c513476?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MTAwNTd8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/verdens-okonomiske-forum-_wef_-utnevner-christine-lagarde-til-styreleder-1.18093327",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-04T18:47:37.197Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1796410055608.7969,
-      "title": "John Bolton dømt til seks måneder i fengsel",
-      "slug": "john-bolton-dmt-til-seks-mneder-i-fengsel",
-      "content": "Den tidligere nasjonale sikkerhetsrådgiveren John Bolton (78) er dømt til seks måneders soning i fengsel for oppbevaring av hemmeligstemplede dokumenter og for ulovlig å ha sendt informasjon til familiemedlemmer.\n\nBolton var nasjonal sikkerhetsrådgiver i Donald Trumps første periode. 78-åringen er en av flere kritikere som er blitt straffeforfulgt etter at Trump returnerte til Det hvite hus.\n\nHan falt i unåde etter å ha gitt ut den svært kritiske boken «The Room Where It Happened». Han har i årene siden vært en frittalende kritiker av Trump, som han mener er uskikket til å være president.",
-      "excerpt": "Den tidligere nasjonale sikkerhetsrådgiveren John Bolton (78) er dømt til seks måneders soning i fengsel for oppbevaring av hemmeligstemplede dokumenter og for ulovlig å ha sendt informasjon til familiemedlemmer.\n\nBolton var nasjonal sikkerhetsrådgiver i Donald Trumps første periode. 78-åringen er...",
-      "image": "https://images.unsplash.com/photo-1777918041399-6eee8b5d28d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTY0MTAwNTV8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/john-bolton-domt-til-seks-maneder-i-fengsel-1.18093383",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-04T18:47:35.608Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1796374405654.7668,
-      "title": "USA: Demokratane har sikra 260 seter i representanthuset",
-      "slug": "usa-demokratane-har-sikra-260-seter-i-representanthuset",
-      "content": "Etter ei ny-opptelling av røystene har Jake Johnson vunne første distrikt i Minnesota.\n\nDet ser ut til at demokratane kjem til å ha majoritet med 260 mot 175 seter i representanthuset, skriv CNN.\n\nSaman med ein majoritet på 56-44 i senatet, blir det ein historisk sterk majoritet for demokratane.\n\nUSA\n\nFra 20. januar 2025 er Donald Trump igjen president i USA, hvor det bor mer enn 330 millioner mennesker fordelt på 50 stater.",
-      "excerpt": "Etter ei ny-opptelling av røystene har Jake Johnson vunne første distrikt i Minnesota.\n\nDet ser ut til at demokratane kjem til å ha majoritet med 260 mot 175 seter i representanthuset, skriv CNN.\n\nSaman med ein majoritet på 56-44 i senatet, blir det ein historisk sterk majoritet for...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/usa_-demokratane-har-sikra-260-seter-i-representanthuset-1.18093030",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-04T08:53:25.654Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4557,
+    "totalFetched": 4560,
     "totalPublished": 77,
-    "lastFetch": "2026-12-14T06:08:18.558Z",
+    "lastFetch": "2026-12-15T04:37:28.805Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
