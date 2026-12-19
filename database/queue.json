@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1797713865518.5735,
+      "title": "Nær 400 anholdt i demonstrasjoner i Frankrike",
+      "slug": "nr-400-anholdt-i-demonstrasjoner-i-frankrike",
+      "content": "Minst 370 personer er anholdt i forbindelse med demonstrasjoner i Frankrike lørdag.\n\n44 av dem er anholdt i Paris, opplyser det franske innenriksdepartementet til den franske TV-kanalen BFMTV.\n\nRundt 70.000 politifolk og sikkerhetsstyrker ble satt inn over hele landet i påvente av demonstrasjonene.\n\nI sosiale medier er det oppfordret til nye massedemonstrasjoner lørdag og søndag – som er den første helgen i skoleferien og den siste helgen med julehandel.\n\nI Paris og andre byer ble flere protestmarsjer forbudt.",
+      "excerpt": "Minst 370 personer er anholdt i forbindelse med demonstrasjoner i Frankrike lørdag.\n\n44 av dem er anholdt i Paris, opplyser det franske innenriksdepartementet til den franske TV-kanalen BFMTV.\n\nRundt 70.000 politifolk og sikkerhetsstyrker ble satt inn over hele landet i påvente av...",
+      "image": "https://images.unsplash.com/photo-1599847740927-599426b94713?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3MTM4NjV8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/naer-400-anholdt-i-demonstrasjoner-i-frankrike-1.18097776",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-19T20:57:45.518Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1797713863771.6543,
+      "title": "Tusenvis protesterer mot Israels nye regjering",
+      "slug": "tusenvis-protesterer-mot-israels-nye-regjering",
+      "content": "Flere tusen samlet seg lørdag kveld i Tel Aviv for å protestere mot den nye regjeringen til Gadi Eisenkot.\n\nPolitiet har frigjort Knessets talsmann Matan Kahana etter at høyreorienterte demonstranter omringet bilen hans i mer enn tre timer, skriver Haaretz.\n\nIfølge israelsk presse har høyreorienterte demonstranter også samlet seg utenfor hjemmet til lederen for det arabisk-israelske partiet Ra'am, Mansour Abbas.\n\nAbbas og familien hans skal visstnok ikke være hjemme.",
+      "excerpt": "Flere tusen samlet seg lørdag kveld i Tel Aviv for å protestere mot den nye regjeringen til Gadi Eisenkot.\n\nPolitiet har frigjort Knessets talsmann Matan Kahana etter at høyreorienterte demonstranter omringet bilen hans i mer enn tre timer, skriver Haaretz.\n\nIfølge israelsk presse har...",
+      "image": "https://images.unsplash.com/photo-1655802521623-03ffe99c95bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3MTM4NjN8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/tusenvis-protesterer-mot-israels-nye-regjering--1.18097778",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-19T20:57:43.771Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1797713862161.5564,
+      "title": "Netanyahu: «De jobber for å ødelegge Israel»",
+      "slug": "netanyahu-de-jobber-for-delegge-israel",
+      "content": "Tidligere statsminister Benjamin Netanyahu snakket lørdag kveld til tusenvis av regjeringsfiendtlige demonstranter i Tel Aviv.\n\nNetanyahu sa i en videooverført tale at: «Vår eksistens er i fare».\n\nIfølge avisen Haaretz, anklaget Netanyahu en regjering av «venstreorienterte og terroristtilhengere» for å ha tatt makten i Israel.\n\n«Unngå vold, og like viktig, vær forsiktige med iscenesatte provokasjoner som er ment å delegitimere vår hellige sak», la han til.\n\nNetanyahu ba også israelske demonstranter kjempe mot den nye regjeringen «i gatene, og overalt», skriver AFP.",
+      "excerpt": "Tidligere statsminister Benjamin Netanyahu snakket lørdag kveld til tusenvis av regjeringsfiendtlige demonstranter i Tel Aviv.\n\nNetanyahu sa i en videooverført tale at: «Vår eksistens er i fare».\n\nIfølge avisen Haaretz, anklaget Netanyahu en regjering av «venstreorienterte og terroristtilhengere»...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/netanyahu_-_de-jobber-for-a-odelegge-israel_-1.18097779",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-19T20:57:42.161Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1797698365299.6643,
       "title": "Israelsk høyreside planlegger ny massedemonstrasjon",
       "slug": "israelsk-hyreside-planlegger-ny-massedemonstrasjon",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-13T15:40:42.844Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1797176441250.8142,
-      "title": "Soldater drept i droneangrep i Colombia",
-      "slug": "soldater-drept-i-droneangrep-i-colombia",
-      "content": "Seks soldater ble drept og fire såret da droner ladet med eksplosiver angrep en tropp i Catatumbo-regionen nær grensa til Venezuela.\n\n– Et angrep fant sted med eksplosive droner, noe som førte til at seks av våre soldater døde, heter det i en uttalelse fra det colombianske militæret.\n\nI en uttalelse heter det at soldatene var i regionen i forbindelse med en «operasjon for å beskytte regionens innbyggere». Catatumbo er rik på naturressurser, men også underutviklet og preget av fattigdom.\n\nDet har vært flere voldshendelser i Colombia den siste tida. Tidligere i uka opplyste president Abelardo de la Espriella at 20 personer ble drept i et luftangrep mot et lager som ble brukt av utbrytere fra den tidligere Farc-geriljaen.\n\nDe drepte samarbeidet med Colombias største narkotikakartell, ifølge presidenten.",
-      "excerpt": "Seks soldater ble drept og fire såret da droner ladet med eksplosiver angrep en tropp i Catatumbo-regionen nær grensa til Venezuela.\n\n– Et angrep fant sted med eksplosive droner, noe som førte til at seks av våre soldater døde, heter det i en uttalelse fra det colombianske militæret.\n\nI en...",
-      "image": "https://images.unsplash.com/photo-1517216015940-049a2d4e2da4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxNzY0NDF8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/soldater-drept-i-droneangrep-i-colombia-1.18096484",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-13T15:40:41.251Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1797176439597.158,
-      "title": "Medier ber Eisenkot om adgang til Gaza",
-      "slug": "medier-ber-eisenkot-om-adgang-til-gaza",
-      "content": "Foreign Press Association (FPA) i Israel ber landets nye statsminister Gadi Eisenkot om å gi utenlandske journalister uhindret adgang til Gazastripen.\n\nSiden oktober 2023 har kun noen titall utenlandske journalister sluppet inn i Gaza, og bare under streng kontroll med israelsk militæreskorte. Israelske myndigheter har tidligere opprettholdt forbudet av sikkerhetshensyn.\n\nIsraels nye regjering har understreket at den støtter pressefrihet, og FPA ber nå Eisenkot leve opp til løftet.\n\n– Eisenkot, du ba verden dømme regjeringen din etter hva den gjør. Vi oppfordrer deg til å handle nå: Slipp oss inn i Gaza. Det er på høy tid, heter det videre, heter det i uttalelsen fra FPA.\n\nGazastripen\n\nDen palestinske enklaven som er styrt av Hamas, har vært blokkert av Israel siden 2006.",
-      "excerpt": "Foreign Press Association (FPA) i Israel ber landets nye statsminister Gadi Eisenkot om å gi utenlandske journalister uhindret adgang til Gazastripen.\n\nSiden oktober 2023 har kun noen titall utenlandske journalister sluppet inn i Gaza, og bare under streng kontroll med israelsk militæreskorte....",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/medier-ber-eisenkot-om-adgang-til-gaza-1.18096485",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-13T15:40:39.597Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1797126667298.1377,
-      "title": "Tog strømløst på Bergensbanen – 50 passasjerer venter om bord",
-      "slug": "tog-strmlst-p-bergensbanen-50-passasjerer-venter-om-bord",
-      "content": "Et tog har blitt strømløst på Bergensbanen mellom Hol og Geilo, opplyser Sør-Øst politidistrikt.\n\n50 passasjerer har ventet om bord i nesten fire timer.\n\n– Det involverte jernbaneselskapet jobber med å fremskaffe alternativ transport til cirka 50 passasjerer som er om bord på toget, skriver operasjonsleder Espen Reite.\n\nLokalt brannvesen er fremme ved togsettet og jobber med å skaffe varme til de reisende. Brannvesenet og Røde Kors har kommet til med varmekilder.\n\nVy skriver på sine nettsider at trafikken er stengt mellom Ål og Geilo på grunn av problemene med strømmen, og at Bane Nor arbeider med å rette feilen.",
-      "excerpt": "Et tog har blitt strømløst på Bergensbanen mellom Hol og Geilo, opplyser Sør-Øst politidistrikt.\n\n50 passasjerer har ventet om bord i nesten fire timer.\n\n– Det involverte jernbaneselskapet jobber med å fremskaffe alternativ transport til cirka 50 passasjerer som er om bord på toget, skriver...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/tog-stromlost-pa-bergensbanen-_-50-passasjerer-venter-om-bord-1.18096297",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-13T01:51:07.298Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4603,
+    "totalFetched": 4606,
     "totalPublished": 77,
-    "lastFetch": "2026-12-19T16:39:27.105Z",
+    "lastFetch": "2026-12-19T20:57:47.168Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
