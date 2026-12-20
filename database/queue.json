@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": 1797796208041.8699,
+      "title": "Senatet har godkjent eksportrestriksjoner på databrikker til Kina",
+      "slug": "senatet-har-godkjent-eksportrestriksjoner-p-databrikker-til-",
+      "content": "Senatet har godkjent tre lovforslag som skal begrense eksporten av databrikker til blant annet Kina. Mandag skal forslagene stemmes over i Representantenes hus.\n\nUtfallet i Representantenes hus er fortsatt usikkert, skriver nyhetsbyrået AFP.\n\nUSA vil få bedre kontroll over eksporten av databrikker i kjølvannet av Nvidia-skandalen. Skandalen startet med toppsjef Jensen Huangs utroskapsavsløring med en kvinne som er anklaget for å være kinesisk spion. Både kvinnen og kinesiske myndigheter avviser spionanklagene.\n\nDersom lovforslagene trer i kraft, kommer det trolig til å provosere Kina.",
+      "excerpt": "Senatet har godkjent tre lovforslag som skal begrense eksporten av databrikker til blant annet Kina. Mandag skal forslagene stemmes over i Representantenes hus.\n\nUtfallet i Representantenes hus er fortsatt usikkert, skriver nyhetsbyrået AFP.\n\nUSA vil få bedre kontroll over eksporten av databrikker...",
+      "image": "https://images.unsplash.com/photo-1731779455735-7b9675d9e028?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3OTYyMDd8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/senatet-har-godkjent-eksportrestriksjoner-pa-databrikker-til-kina-1.18097826",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-20T19:50:08.041Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1797752565778.9082,
       "title": "Flere henrettet for kirkeangrep i Jordan",
       "slug": "flere-henrettet-for-kirkeangrep-i-jordan",
@@ -636,25 +649,12 @@
       "fetched_at": "2026-12-16T01:59:36.681Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1797309447626.3813,
-      "title": "17-åring skal stilles for retten som voksen etter T-banedrap i New York",
-      "slug": "17ring-skal-stilles-for-retten-som-voksen-etter-tbanedrap-i-",
-      "content": "En 17-åring risikerer livsvarig fengsel etter at en kinesisk kokk ble slått og sparket til døde på en T-banestasjon i New York i november.\n\n17-åringen nektet straffskyld for drap da han mandag møtte i retten i Brooklyn. Dommer Craig Walker besluttet at han skal stilles for retten som voksen.\n\n17-åringen og en gutt som var 12 år da angrepet fant sted, er anklaget for å ha jaget 42 år gamle Liang Jiecai ut av et T-banetog og deretter slått og sparket ham på perrongen.\n\nLiang fikk alvorlige hodeskader og døde på sykehus vel en uke senere. Drapet har vakt sterke reaksjoner i Asia og ført til demonstrasjoner i USA og Europa. skriver NTB.\n\nUSA\n\nFra 20. januar 2025 er Donald Trump igjen president i USA, hvor det bor mer enn 330 millioner mennesker fordelt på 50 stater.",
-      "excerpt": "En 17-åring risikerer livsvarig fengsel etter at en kinesisk kokk ble slått og sparket til døde på en T-banestasjon i New York i november.\n\n17-åringen nektet straffskyld for drap da han mandag møtte i retten i Brooklyn. Dommer Craig Walker besluttet at han skal stilles for retten som...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/17-aring-skal-stilles-for-retten-som-voksen-etter-t-banedrap-i-new-york-1.18096851",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-15T04:37:27.626Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4609,
+    "totalFetched": 4610,
     "totalPublished": 77,
-    "lastFetch": "2026-12-20T14:08:32.311Z",
+    "lastFetch": "2026-12-20T19:50:09.775Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
