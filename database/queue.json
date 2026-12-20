@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": 1797726760607.6514,
+      "title": "Forlenger arbeidet til gruppe som gransker påstått kinesisk innblanding",
+      "slug": "forlenger-arbeidet-til-gruppe-som-gransker-psttt-kinesisk-in",
+      "content": "USAs president Donald Trump opplyste lørdag at han har bedt en arbeidsgruppe i Det hvite hus, som undersøker hvorvidt Kina blandet seg inn i valget i 2020, om å fortsette arbeidet frem til 28. januar 2027.\n\n«Den fant nylig noen ekstremt sensitive dokumenter som må se dagens lys», skrev Trump i et innlegg på Truth Social, uten å gi ytterligere detaljer.\n\nDonald Trump\n\nDonald Trump ble innsatt som USAs 47. president 20. januar 2025. Det er hans andre periode som president.",
+      "excerpt": "USAs president Donald Trump opplyste lørdag at han har bedt en arbeidsgruppe i Det hvite hus, som undersøker hvorvidt Kina blandet seg inn i valget i 2020, om å fortsette arbeidet frem til 28. januar 2027.\n\n«Den fant nylig noen ekstremt sensitive dokumenter som må se dagens lys», skrev Trump i et...",
+      "image": "https://images.unsplash.com/photo-1661451657699-28950f2f2fe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3MjY3NjB8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/forlenger-arbeidet-til-gruppe-som-gransker-pastatt-kinesisk-innblanding--1.18097781",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-20T00:32:40.608Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1797713865518.5735,
       "title": "Nær 400 anholdt i demonstrasjoner i Frankrike",
       "slug": "nr-400-anholdt-i-demonstrasjoner-i-frankrike",
@@ -636,25 +649,12 @@
       "fetched_at": "2026-12-15T04:37:24.602Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1797176442844.8193,
-      "title": "Zelenskyj: Norge blir Ukrainas talerør på G20-toppmøtet",
-      "slug": "zelenskyj-norge-blir-ukrainas-talerr-p-g20toppmtet",
-      "content": "Ukraina er ikke invitert på G20-toppmøtet i Florida, men president Volodymyr Zelenskyj setter sin lit til at Norge snakker på vegne av ukrainerne, skriver han på X.\n\nZelenskyj skriver i et innlegg søndag at han har snakket med statsminister Jonas Gahr Støre (Ap) på telefon etter det som har vært en vanskelig uke for ukrainerne med «nesten konstante russiske angrep».\n\n– Vi koordinerte oss før G20-toppmøtet: Norge vil være representert der, så de ukrainske standpunktene vil bli formidlet med tyngde der også. Takk for det. Vi deler et felles mål: større sikkerhet, skriver Zelenskyj.\n\nVidere skriver han at de to diskuterte kontakt med amerikanerne og diplomatikk på generelt grunnlag.\n\n– Takk til Norge for deres urokkelige støtte, skriver Zelenskyj.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
-      "excerpt": "Ukraina er ikke invitert på G20-toppmøtet i Florida, men president Volodymyr Zelenskyj setter sin lit til at Norge snakker på vegne av ukrainerne, skriver han på X.\n\nZelenskyj skriver i et innlegg søndag at han har snakket med statsminister Jonas Gahr Støre (Ap) på telefon etter det som har vært en...",
-      "image": "https://images.unsplash.com/photo-1615758369849-110c9ae725ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTcxNzY0NDJ8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/zelenskyj_-norge-blir-ukrainas-taleror-pa-g20-toppmotet-1.18096461",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-13T15:40:42.844Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4606,
+    "totalFetched": 4607,
     "totalPublished": 77,
-    "lastFetch": "2026-12-19T20:57:47.168Z",
+    "lastFetch": "2026-12-20T00:32:41.982Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
