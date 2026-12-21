@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1797893514419.4355,
+      "title": "Strømløst i flere ukrainske regioner",
+      "slug": "strmlst-i-flere-ukrainske-regioner",
+      "content": "Russiske angrep har ført til omfattende strømbrudd i regionene Sumy og Ternopil, opplyser det statlige energiselskapet Ukrenergo.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
+      "excerpt": "Russiske angrep har ført til omfattende strømbrudd i regionene Sumy og Ternopil, opplyser det statlige energiselskapet Ukrenergo.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen...",
+      "image": "https://images.unsplash.com/photo-1690380019593-693590dd509b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4OTM1MTR8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/stromlost-i-flere-ukrainske-regioner-1.18097970",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-21T22:51:54.419Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1797893512739.0303,
+      "title": "Sikkerhetsrådet utpeker midlertidig FN-topp",
+      "slug": "sikkerhetsrdet-utpeker-midlertidig-fntopp",
+      "content": "Catherine Pollard er utnevnt av Sikkerhetsrådet til midlertidig generalsekretær for FN når Antonio Guterres går av ved nyttår.\n\nPollard skal fungere i to måneder, mens Sikkerhetsrådet forsøker å enes om en permanent leder.\n\nCatherine Pollard kommer fra Guyana og har jobbet som diplomat i FN-systemet i en årrekke.\n\nAntonio Guterres har vært generalsekretær siden 2017.\n\nDe forente nasjoner (FN)\n\nFN ble opprettet like etter andre verdenskrig, i hovedsak for å unngå lignende krigssituasjoner i framtiden. Hovedkontoret ligger i New York i USA, og organisasjonen har 193 medlemsland.",
+      "excerpt": "Catherine Pollard er utnevnt av Sikkerhetsrådet til midlertidig generalsekretær for FN når Antonio Guterres går av ved nyttår.\n\nPollard skal fungere i to måneder, mens Sikkerhetsrådet forsøker å enes om en permanent leder.\n\nCatherine Pollard kommer fra Guyana og har jobbet som diplomat i...",
+      "image": "https://images.unsplash.com/photo-1792939091104-3a04633590f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4OTM1MTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/sikkerhetsradet-utpeker-midlertidig-fn-topp-1.18097988",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-21T22:51:52.739Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1797893511139.0742,
+      "title": "Kongressen har vedtatt eksportrestriksjoner på databrikker",
+      "slug": "kongressen-har-vedtatt-eksportrestriksjoner-p-databrikker",
+      "content": "Representantenes hus i den amerikanske Kongressen har vedtatt et lovforslag som skal begrense eksport av avanserte databrikker til Kina, melder AFP.\n\nLoven som ble vedtatt med et stort flertall i både Senatet og Huset blir nå sendt videre til president Donald Trump for signering.\n\nRestriksjonene kommer i kjølvannet av Nvidia-skandalen som har ført til økt bekymring for ulovlig videresalg av avanserte brikker til Kina, etter at Nvidia-sjef Jensen Huang erkjente et forhold til en forretningskvinne som mistenkes for å være kinesisk spion.",
+      "excerpt": "Representantenes hus i den amerikanske Kongressen har vedtatt et lovforslag som skal begrense eksport av avanserte databrikker til Kina, melder AFP.\n\nLoven som ble vedtatt med et stort flertall i både Senatet og Huset blir nå sendt videre til president Donald Trump for signering.\n\nRestriksjonene...",
+      "image": "https://images.unsplash.com/photo-1697193596436-86f818d0f10d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc4OTM1MTF8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/kongressen-har-vedtatt-eksportrestriksjoner-pa-databrikker-1.18098000",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-21T22:51:51.139Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1797863434107.183,
       "title": "Dømt til 21 års forvaring for drap",
       "slug": "dmt-til-21-rs-forvaring-for-drap",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-16T22:04:37.151Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1797458675650.855,
-      "title": "Hafslund oppretter ekstern gransking",
-      "slug": "hafslund-oppretter-ekstern-gransking",
-      "content": "Hafslund Celsio opplyser at de starter en ekstern gransking av etter fjernvarmelekkasjen i Oslo sentrum onsdag og lekkasjen på Grønland 4. november.\n\nOnsdag ble en person er alvorlig brannskadet da varmt vann og damp strømmet opp fra bakken i Rosenkrantz’ gate i Oslo.\n\nEt nærliggende hotell ble evakuert. Lekkasjen ble stanset i løpet av en time, og reparasjonsarbeidet er i gang. Årsaken er foreløpig ikke kjent.",
-      "excerpt": "Hafslund Celsio opplyser at de starter en ekstern gransking av etter fjernvarmelekkasjen i Oslo sentrum onsdag og lekkasjen på Grønland 4. november.\n\nOnsdag ble en person er alvorlig brannskadet da varmt vann og damp strømmet opp fra bakken i Rosenkrantz’ gate i Oslo.\n\nEt nærliggende hotell ble...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/hafslund-oppretter-ekstern-gransking-1.18097273",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-16T22:04:35.650Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1797458674090.312,
-      "title": "Regjeringen vil ikke forby kundeutbytte",
-      "slug": "regjeringen-vil-ikke-forby-kundeutbytte",
-      "content": "Norske sparebanker har siden 2009 hatt anledning til å betale ut deler av overskuddet sitt som kundeutbytte.\n\nOrdningen har vært diskutert, og i 2024 satte regjeringen ned et utvalg som anbefalte å avvikle kundeutbytte.\n\nUtvalget kritiserte ordningen for å være konkurransevridende og at de gjør prisene til bankene uoversiktlige\n\nOnsdag ga finansminister Jens Stoltenberg beskjed om hvordan regjeringen vil følge opp utvalgets arbeid:\n\n– Regjeringen vil ikke forby kundeutbytte for sparebankene, men dagens finansiering reiser noen dilemmaer som vi vil komme tilbake til i en helhetlig lovproposisjon høsten 2027, sier Stoltenberg på dagens pressekonferanse.",
-      "excerpt": "Norske sparebanker har siden 2009 hatt anledning til å betale ut deler av overskuddet sitt som kundeutbytte.\n\nOrdningen har vært diskutert, og i 2024 satte regjeringen ned et utvalg som anbefalte å avvikle kundeutbytte.\n\nUtvalget kritiserte ordningen for å være konkurransevridende og at de gjør...",
-      "image": "https://images.unsplash.com/photo-1667560756085-b821e52b9b36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc0NTg2NzR8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/regjeringen-vil-ikke-forby-kundeutbytte-1.18097275",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-16T22:04:34.090Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1797427419190.5745,
-      "title": "Svenske TV4 felt etter bilde av dronning Mette-Marit på sykehus",
-      "slug": "svenske-tv4-felt-etter-bilde-av-dronning-mettemarit-p-sykehu",
-      "content": "Dronningen og det norske kongehuset klaget inn TV4 Nyheterna til Mediernas etiknämnd, Sveriges svar på Pressens Faglige Utvalg (PFU).\n\nÅrsaken var at kanalen hadde publisert det som fremstår som et snikfotografert bilde fra den daværende kronprinsessens sykehusopphold etter lungetransplantasjonen i sommer, skriver nettavisen Omni.\n\nNemnda har konkludert at kanalen brøt god presseskikk ved å publisere bildet.\n\n– Publiseringen i TV4 har utsatt dronning Mette-Marit og kong Haakon for en krenkelse og et inngrep i privatlivets fred som ikke kan forsvares presseetisk, skriver nemnda i sin avgjørelse, ifølge Omni.\n\nPresseetikk\n\nNorsk Presseforbund er et fellesorgan for norske medieorganisasjoner og bedrifter: Norsk Journalistlag, Norsk Redaktørforening, Mediebedriftenes Landsforening, NRK, TV 2, Landslaget for Lokalaviser og sju andre organisasjoner og bedrifter.\n\nKongefamilien\n\nKong Haakon VIII ble Norges konge 28. august 2026. Hans kone, Mette-Marit, ble samtidig landets dronning.",
-      "excerpt": "Dronningen og det norske kongehuset klaget inn TV4 Nyheterna til Mediernas etiknämnd, Sveriges svar på Pressens Faglige Utvalg (PFU).\n\nÅrsaken var at kanalen hadde publisert det som fremstår som et snikfotografert bilde fra den daværende kronprinsessens sykehusopphold etter lungetransplantasjonen i...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/svenske-tv4-felt-etter-bilde-av-dronning-mette-marit-pa-sykehus-1.18097153",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-16T13:23:39.190Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4616,
+    "totalFetched": 4619,
     "totalPublished": 77,
-    "lastFetch": "2026-12-21T14:30:35.473Z",
+    "lastFetch": "2026-12-21T22:51:55.764Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
