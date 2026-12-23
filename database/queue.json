@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1798065564805.0437,
+      "title": "Fly måtte avbryte takeoff på Oslo lufthavn",
+      "slug": "fly-mtte-avbryte-takeoff-p-oslo-lufthavn",
+      "content": "Et fly med over 180 passasjerer har avbrutt take off og foretatt en kraftig oppbremsing, melder politiet.\n\nDet er satt full beredskap. Nødetatene er fremme ved flyet.\n\nFlyet blir ført videre for evakuering på egnet sted.",
+      "excerpt": "Et fly med over 180 passasjerer har avbrutt take off og foretatt en kraftig oppbremsing, melder politiet.\n\nDet er satt full beredskap. Nødetatene er fremme ved flyet.\n\nFlyet blir ført videre for evakuering på egnet sted.",
+      "image": "https://images.unsplash.com/photo-1659628241351-e344b9ae443d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNjU1NjR8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/fly-matte-avbryte-takeoff-pa-oslo-lufthavn-1.18098216",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-23T22:39:24.805Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798065563042.8018,
+      "title": "Mehl sier hun har behov for betenkningstid",
+      "slug": "mehl-sier-hun-har-behov-for-betenkningstid",
+      "content": "Emilie Enger Mehl har landet i Norge og ble møtt av pressen med spørsmål om hun er kandidat til å ta over som leder i Senterpartiet etter Trygve Slagsvold Vedum.\n\nMehl har sagt at hun stiller seg til disposisjon for valgkomiteen, men har ikke lansert sitt kandidatur.\n\n– Jeg har lyst til å tenke mer. Det er et stort spørsmål jeg må komme tilbake til.\n\nSenterpartiet\n\nSenterpartiet ble stiftet i 1920 under navnet Bondepartiet. Trygve Slagsvold Vedum er partiets leder. Senterpartiet fikk 5,6 prosent i stortingsvalget, en nedgang på 7,9 prosentpoeng.",
+      "excerpt": "Emilie Enger Mehl har landet i Norge og ble møtt av pressen med spørsmål om hun er kandidat til å ta over som leder i Senterpartiet etter Trygve Slagsvold Vedum.\n\nMehl har sagt at hun stiller seg til disposisjon for valgkomiteen, men har ikke lansert sitt kandidatur.\n\n– Jeg har lyst til å tenke...",
+      "image": "https://images.unsplash.com/photo-1686731709928-a603b9ca9a82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNjU1NjJ8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/mehl-sier-hun-har-behov-for-betenkningstid-1.18098224",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-23T22:39:23.042Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798065561281.5945,
+      "title": "Barn alvorlig skadd etter påkjørsel i Hallingdal",
+      "slug": "barn-alvorlig-skadd-etter-pkjrsel-i-hallingdal",
+      "content": "Et barn er alvorlig skadet etter en trafikkulykke i Hallingdal like etter klokken 20.\n\nBarnet satt på akebrett da det ble påkjørt av en bil og fraktet til legevakten.\n\nOperasjonsleder Ståle Fuglaas sier til NRK at ulykken skjedde i et boligområde ved en trafikkert vei.\n\n– På grunn av dårlig flyvær bli barnet transportert i ambulanse med lege til sykehus.\n\nPolitiet foretar åstedsundersøkelser på stedet og avhører vitner og føreren.",
+      "excerpt": "Et barn er alvorlig skadet etter en trafikkulykke i Hallingdal like etter klokken 20.\n\nBarnet satt på akebrett da det ble påkjørt av en bil og fraktet til legevakten.\n\nOperasjonsleder Ståle Fuglaas sier til NRK at ulykken skjedde i et boligområde ved en trafikkert vei.\n\n– På grunn av dårlig flyvær...",
+      "image": "https://images.unsplash.com/photo-1699300017198-e976fa72919c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNjU1NjF8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/barn-alvorlig-skadd-etter-pakjorsel-i-hallingdal-1.18098227",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-23T22:39:21.282Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798045436991.682,
       "title": "Immigration to Norway continues to fall, report shows",
       "slug": "immigration-to-norway-continues-to-fall-report-shows",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-18T18:40:24.384Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1797619222826.2263,
-      "title": "Bjørn Arild Gram: Åpen for å ta over som partileder",
-      "slug": "bjrn-arild-gram-pen-for-ta-over-som-partileder",
-      "content": "Gram sier at valgkomiteen har en viktig jobb foran seg:  – Jeg har sagt til valgkomiteen at jeg ønsker gjenvalg til sentralstyret, og at jeg er åpen for å ta de posisjonene som komiteen og partiet ønsker at jeg skal ta.  Betyr det at du tenkte deg å ta over som leder?  – Det betyr at jeg er åpen for det hvis komiteen og partiet ønsker det, men jeg synes vi skal gjennomføre en grundig prosess og se på hvordan vi kan sette opp et best mulig team til å lede partiet i årene framover.\n\nSenterpartiet\n\nSenterpartiet ble stiftet i 1920 under navnet Bondepartiet. Trygve Slagsvold Vedum er partiets leder. Senterpartiet fikk 5,6 prosent i stortingsvalget, en nedgang på 7,9 prosentpoeng.",
-      "excerpt": "Gram sier at valgkomiteen har en viktig jobb foran seg:  – Jeg har sagt til valgkomiteen at jeg ønsker gjenvalg til sentralstyret, og at jeg er åpen for å ta de posisjonene som komiteen og partiet ønsker at jeg skal ta.  Betyr det at du tenkte deg å ta over som leder?  – Det betyr at jeg er åpen...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/bjorn-arild-gram_-apen-for-a-ta-over-som-partileder-1.18097735",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-18T18:40:22.826Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1797595758130.2239,
-      "title": "Norwegian word of the day: Uvær",
-      "slug": "norwegian-word-of-the-day-uvr",
-      "content": "Add a comment\n                                                                                            \n                                        \n                                                                        \n                                        \n                                            \n                                        \n                                    \n                                    \n                                        \n                                            \n                                        \n                                    \n                                    \n                                        \n                                            \n                                        \n                                    \n                                \n                            \n                        \n                    \n                    \n                    \n                            \n                            Photo by Francesco Ungaro on Unsplash and Nicolas Raymond/FlickR\n                    \n                                            \n                            \n        \n            \n            \n            \n            \n        \n        Add The Local as a preferred source\n    \n                        \n                                        \n                        Given the weather recently, it should come as no surprise that 'uvær' is the latest Norwegian word of the day.\n\nUvær is a useful Norwegian term without a direct one-word equivalent in English. Depending on the context, you could translate it as 'bad weather', 'inclement weather', or even 'storm'.\n\nThe word can be used to describe windy, rainy weather, even if the wind speeds don't qualify as a storm. The Norwegian word for storm is the same as English. You will also hear storms referred to as ekstremvær, meaning extreme weather.\n\nMore mild rainy conditions can be described as yr. Yr is the word used to describe drizzle. If you are into the specifics and are willing to challenge yourself to measure raindrops – drizzle is precipitation with a drop size of less than 0.5 mm and is a transition between rain and clouds.\n\nOn its own, vær means weather and comes from the Old Norse term veðr and is related to the equivalent words in many other languages: English 'weather', German Wetter, Swedish väder and Dutch weer, to name a few. The root of the Old Norse word means 'gust' or 'breath'. It eventually became generalised to refer to both good and bad weather conditions.\n\nThe prefix u is most often used in Norwegian as a form of negation for adjectives. For example, lykkelig (happy) becomes ulykkelig (unhappy), mulig (possible) becomes umulig (impossible) and so on. It can also be used as a prefix to denote an abnormal, extreme form of the root noun, implying judgment from the speaker. For example, the word udyr means 'beast' or 'monster' from u + dyr (animal).\n\nIn this case, u isn't a negation but a sign of abnormality and undesirability, a distorted form of the root word. And uvær falls into this category: it doesn't refer to a lack of weather but rather weather that is unusual and extreme, with negative consequences.\n\nAnother form of a 'u prefix' would be ukultur. The word refers to bad behaviour or a generally hostile culture for work and education.\n\nThe weather forecast says there will be bad weather and strong winds.\n\nJoin the conversation in our comments section below. Share your own views and experience and if you have a question or suggestion for our journalists then email us at news@thelocal.no.\n                Please keep comments civil, constructive and on topic – and make sure to read our terms of use before getting involved.",
-      "excerpt": "Add a comment...",
-      "image": "https://images.unsplash.com/photo-1735835042649-99b3a750e7b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1OTU3NTh8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.thelocal.no/20230808/norwegian-word-of-the-day-uvaer",
-      "source_name": "The Local Norway",
-      "fetched_at": "2026-12-18T12:09:18.130Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1797595754681.7832,
-      "title": "Mann alvorlig skadet etter arbeidsulykke i Vestby",
-      "slug": "mann-alvorlig-skadet-etter-arbeidsulykke-i-vestby",
-      "content": "En mann er alvorlig skadet etter en arbeidsulykke i et lagerlokale i Vestby, opplyser politiet fredag morgen.\n\n– Mannen skal ha blitt frigjort etter å ha kommet i klem, og det kan være snakk om at han har fått en stor kran over seg, opplyser operasjonsleder Gisle Sveen i Øst politidistrikt.\n\nMannen er bevisst, og nødetatene er fremme på stedet.",
-      "excerpt": "En mann er alvorlig skadet etter en arbeidsulykke i et lagerlokale i Vestby, opplyser politiet fredag morgen.\n\n– Mannen skal ha blitt frigjort etter å ha kommet i klem, og det kan være snakk om at han har fått en stor kran over seg, opplyser operasjonsleder Gisle Sveen i Øst politidistrikt.\n\nMannen...",
-      "image": "https://images.unsplash.com/photo-1763702433943-a7529b7f275d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1OTU3NTR8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/mann-alvorlig-skadet-etter-arbeidsulykke-i-vestby-1.18097556",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-18T12:09:14.681Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4637,
+    "totalFetched": 4640,
     "totalPublished": 77,
-    "lastFetch": "2026-12-23T17:03:57.992Z",
+    "lastFetch": "2026-12-23T22:39:26.619Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
