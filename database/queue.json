@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1798015183516.3132,
+      "title": "Minst ti drept i nye angrep før våpenhvile i Ukraina",
+      "slug": "minst-ti-drept-i-nye-angrep-fr-vpenhvile-i-ukraina",
+      "content": "Minst ti mennesker er drept i russiske angrep mot Ukraina, kort tid før julens våpenhvile trer i kraft. Samtidig melder Russland at de har skutt ned 850 ukrainske droner.\n\nI Kyiv er to personer funnet døde etter to separate missilangrep, skriver nødetatene på Telegram. Ytterligere 18 personer ble såret.\n\nAngrepene skjer like før en våpenhvile som skal tre i kraft klokken 22.01 norsk tid lille julaften. Den varer etter planen til 22.01 den 25. desember.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
+      "excerpt": "Minst ti mennesker er drept i russiske angrep mot Ukraina, kort tid før julens våpenhvile trer i kraft. Samtidig melder Russland at de har skutt ned 850 ukrainske droner.\n\nI Kyiv er to personer funnet døde etter to separate missilangrep, skriver nødetatene på Telegram. Ytterligere 18 personer ble...",
+      "image": "https://images.unsplash.com/photo-1777918041399-6eee8b5d28d8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwMTUxODN8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/minst-ti-drept-i-nye-angrep-for-vapenhvile-i-ukraina-1.18098151",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-23T08:39:43.516Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798015181909.3643,
+      "title": "Kenya erklærer at ebolautbrudd er over",
+      "slug": "kenya-erklrer-at-ebolautbrudd-er-over",
+      "content": "Etter seks uker uten nye smittetilfeller erklærer Kenyas helsemyndigheter at ebolautbruddet i landet er over.\n\nUtbruddet av ebola i Kenya startet i oktober, og ni tilfeller er bekreftet. To av pasientene døde.\n\nSamtidig er det rapportert inn over 13.000 smittetilfeller og 6000 dødsfall i Kongo, i det er det nest største ebolautbruddet som noen gang er registrert.\n\nDet er også registrert smittetilfeller i Uganda og Nigeria i år, men også disse lokale utbruddene er over.\n\nEbola\n\nEbolaepidemien i årene 2013-2015 livet av 11.300 mennesker i de tre vestafrikanske landene Guinea, Sierra Leone og Liberia. Etter at det store utbruddet var over, er det registrert flere sporadiske tilfeller av smitte.",
+      "excerpt": "Etter seks uker uten nye smittetilfeller erklærer Kenyas helsemyndigheter at ebolautbruddet i landet er over.\n\nUtbruddet av ebola i Kenya startet i oktober, og ni tilfeller er bekreftet. To av pasientene døde.\n\nSamtidig er det rapportert inn over 13.000 smittetilfeller og 6000 dødsfall i Kongo, i...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/kenya-erklaerer-at-ebolautbrudd-er-over-1.18098153",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-23T08:39:41.909Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798015180407.2786,
+      "title": "280 ansatte får opptil en halv million etter arbeidsrettssak",
+      "slug": "280-ansatte-fr-opptil-en-halv-million-etter-arbeidsrettssak",
+      "content": "280 ansatte i velferdsaktøren Humana får til sammen 51 millioner kroner i etterbetaling etter at de vant fram i Arbeidsretten.\n\nSaken startet i 2023, da arbeidsgiveren sa opp en særavtale, samtidig som de ansatte fortsatt å jobbe i såkalt medleverturnus, skriver Fagbladet.\n\nMedleverturnus er en ordning som brukes helse-, omsorgs- og sosialsektoren der ansatte er på jobb i flere døgn sammenhengende og deretter har lengre friperioder.\n\nI gjennomsnitt er det snakk om rundt 180.000 kroner i etterbetaling, men for noen blir det så mye som 500.000.\n\nArbeidsliv\n\nSummen av de som jobber og de som er arbeidsledige kalles for arbeidstyrken. Sammenlignet med andre land er en stor del av befolkningen i Norge i arbeid. I juli 2018 var 70,3 prosent av befolkningen i arbeid eller arbeidsledig, ifølge SSB.",
+      "excerpt": "280 ansatte i velferdsaktøren Humana får til sammen 51 millioner kroner i etterbetaling etter at de vant fram i Arbeidsretten.\n\nSaken startet i 2023, da arbeidsgiveren sa opp en særavtale, samtidig som de ansatte fortsatt å jobbe i såkalt medleverturnus, skriver Fagbladet.\n\nMedleverturnus er en...",
+      "image": "https://images.unsplash.com/photo-1658557722152-8aaa5b2ae7db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwMTUxODB8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/280-ansatte-far-opptil-en-halv-million-etter-arbeidsrettssak-1.18098154",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-23T08:39:40.407Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1797991137364.6006,
       "title": "Kyivs ordfører: Minst én drept i angrep",
       "slug": "kyivs-ordfrer-minst-n-drept-i-angrep",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-18T04:24:31.859Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1797567870201.3542,
-      "title": "Styringsrenten i Japan hevet til det høyeste nivået på 31 år",
-      "slug": "styringsrenten-i-japan-hevet-til-det-hyeste-nivet-p-31-r",
-      "content": "Japans sentralbank hevet fredag som ventet styringsrenten fra 1,25 til rundt 1,5 prosent. Renten har ikke vært høyere på 31 år, ifølge NTB.\n\nSentralbanken viser blant annet til sterk etterspørsel som følge av investeringer i kunstig intelligens og myndighetenes tiltak for å stimulere den økonomiske veksten.",
-      "excerpt": "Japans sentralbank hevet fredag som ventet styringsrenten fra 1,25 til rundt 1,5 prosent. Renten har ikke vært høyere på 31 år, ifølge NTB.\n\nSentralbanken viser blant annet til sterk etterspørsel som følge av investeringer i kunstig intelligens og myndighetenes tiltak for å stimulere den økonomiske...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/styringsrenten-i-japan-hevet-til-det-hoyeste-nivaet-pa-31-ar-1.18097549",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-18T04:24:30.201Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1797549821326.3213,
-      "title": "400.000 nordmenn har allerede endret skattekortet",
-      "slug": "400000-nordmenn-har-allerede-endret-skattekortet",
-      "content": "På to dager har 1,2 millioner nordmenn sjekket skattekortet og 400.000 av disse har allerede sendt inn endringer. Det melder Nettavisen.\n\nDivisjonsdirektør Odd Woxholt oppfordrer flere til å gjøre det samme. Feil opplysninger kan føre til dyr skattesmell.\n\n– Du bør sjekke at inntekt, lån, renter og eventuell boligverdi stemmer. Hvis det har skjedd endringer i økonomien din den siste tiden er det ikke sikkert disse opplysningene er med i skattekortet, sier Woxholt til Nettavisen.\n\nHan anbefaler også å sjekke skattekortet på nytt dersom økonomien endrer seg i løpet av 2027.\n\nSkatt og avgifter\n\nSkatt, økonomiske ytelser, i praksis pengeytelser, som stat og kommune pålegger borgerne uten at disse får direkte motytelser. Avgift, primært betegnelse på en indirekte skatt som er knyttet til bestemte varer og tjenester. (Store Norske Leksikon)",
-      "excerpt": "På to dager har 1,2 millioner nordmenn sjekket skattekortet og 400.000 av disse har allerede sendt inn endringer. Det melder Nettavisen.\n\nDivisjonsdirektør Odd Woxholt oppfordrer flere til å gjøre det samme. Feil opplysninger kan føre til dyr skattesmell.\n\n– Du bør sjekke at inntekt, lån, renter og...",
-      "image": "https://images.unsplash.com/photo-1586711290195-8e73d2758c77?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc1NDk4MjF8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/400.000-nordmenn-har-allerede-endret-skattekortet-1.18097506",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-17T23:23:41.326Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1797549819668.306,
-      "title": "Mulig gasslekkasje på restaurant i Bergen",
-      "slug": "mulig-gasslekkasje-p-restaurant-i-bergen",
-      "content": "Nødetatene rykket sent fredag kveld ut tetter melding om en mulig lekkasje av gass på en restaurant i Bergen sentrum.\n\n– Det er målt et lavt utslag av karbonmonoksid (CO) i en liten del av bygningen, opplyser operasjonsleder Knut Dahl-Michelsen i politiet.\n\nFem personer undersøkes av helseperson etter å ha meldt om hodepine og kvalme.\n\nPolitiet opplyser at det ikke er behov for å evakuere bygningen der restauranten ligger.",
-      "excerpt": "Nødetatene rykket sent fredag kveld ut tetter melding om en mulig lekkasje av gass på en restaurant i Bergen sentrum.\n\n– Det er målt et lavt utslag av karbonmonoksid (CO) i en liten del av bygningen, opplyser operasjonsleder Knut Dahl-Michelsen i politiet.\n\nFem personer undersøkes av helseperson...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/mulig-gasslekkasje-pa-restaurant-i-bergen-1.18097511",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-17T23:23:39.668Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4630,
+    "totalFetched": 4633,
     "totalPublished": 77,
-    "lastFetch": "2026-12-23T01:58:58.960Z",
+    "lastFetch": "2026-12-23T08:39:44.800Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
