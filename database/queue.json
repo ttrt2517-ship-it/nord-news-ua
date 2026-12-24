@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": 1798118780285.98,
+      "title": "Slovenia deltar ikke i neste års Eurovision",
+      "slug": "slovenia-deltar-ikke-i-neste-rs-eurovision",
+      "content": "Slovenia kommer ikke til å delta i Eurovision i 2027. Grunnen til at landet uteblir er økonomi, ifølge den slovenske kringkasteren RVT Slovenia.\n\nI 2026 boikottet Slovenia og flere andre land Eurovision på grunn av Israels deltakelse. Onsdag ble det kjent at Spania boikotter neste års konkurranse av samme grunn.",
+      "excerpt": "Slovenia kommer ikke til å delta i Eurovision i 2027. Grunnen til at landet uteblir er økonomi, ifølge den slovenske kringkasteren RVT Slovenia.\n\nI 2026 boikottet Slovenia og flere andre land Eurovision på grunn av Israels deltakelse. Onsdag ble det kjent at Spania boikotter neste års konkurranse...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/slovenia-deltar-ikke-i-neste-ars-eurovision-1.18098280",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-24T13:26:20.285Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798089371229.2766,
       "title": "Kina kritiserer amerikansk handelspolitikk",
       "slug": "kina-kritiserer-amerikansk-handelspolitikk",
@@ -636,25 +649,12 @@
       "fetched_at": "2026-12-18T23:24:49.891Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1797636287504.5303,
-      "title": "Chilenske brannfolk dømt til fengsel for å ha startet dødsbranner",
-      "slug": "chilenske-brannfolk-dmt-til-fengsel-for-ha-startet-ddsbranne",
-      "content": "De sju brannfolkene ble fredag dømt til mellom 21 og 38 års fengsel. Motivet var ifølge domstolen enten å få overtidsbetalt eller for å få et adrenalinkick.\n\nI tillegg til fengselsstraffene ble de også dømt til å betale tilsvarende rundt 2 millioner kroner i erstatning til den chilenske staten for ødelagte eiendommer i forbindelse med de voldsomme skog- og terrengbrannene i kystbyene Vina del Mar og Valparaíso i 2024.\n\nSkogbrannene var de nest mest dødbringende i verden siden tusenårsskiftet etter de voldsomme skogbrannene i Australia i 2009, der 173 mennesker mistet livet.",
-      "excerpt": "De sju brannfolkene ble fredag dømt til mellom 21 og 38 års fengsel. Motivet var ifølge domstolen enten å få overtidsbetalt eller for å få et adrenalinkick.\n\nI tillegg til fengselsstraffene ble de også dømt til å betale tilsvarende rundt 2 millioner kroner i erstatning til den chilenske staten for...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/-chilenske-brannfolk-domt-til-fengsel-for-a-ha-startet-dodsbranner-1.18097743",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-18T23:24:47.504Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4643,
+    "totalFetched": 4644,
     "totalPublished": 77,
-    "lastFetch": "2026-12-24T05:16:12.820Z",
+    "lastFetch": "2026-12-24T13:26:21.872Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
