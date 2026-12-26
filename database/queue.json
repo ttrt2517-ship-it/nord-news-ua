@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "id": 1798261084815.671,
+      "title": "Bilfører fraktet til sykehus med luftambulanse",
+      "slug": "bilfrer-fraktet-til-sykehus-med-luftambulanse",
+      "content": "En bilfører er fraktet til Universitetssykehuset i Tromsø med luftambulanse etter en trafikkulykke på Senja natt til lørdag.\n\n– Det var en bil og en person involvert i ulykken, opplyser operasjonsleder Robin Åsheim Lindberg i Troms politidistrikt.",
+      "excerpt": "En bilfører er fraktet til Universitetssykehuset i Tromsø med luftambulanse etter en trafikkulykke på Senja natt til lørdag.\n\n– Det var en bil og en person involvert i ulykken, opplyser operasjonsleder Robin Åsheim Lindberg i Troms politidistrikt.",
+      "image": "https://images.unsplash.com/photo-1768257308844-98d4ef308153?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyNjEwODR8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/bilforer-fraktet-til-sykehus-med-luftambulanse--1.18098377",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-26T04:58:04.815Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798261083030.5203,
+      "title": "Minst 17 døde i flom i Ecuador",
+      "slug": "minst-17-dde-i-flom-i-ecuador",
+      "content": "Minst 17 personer har mistet livet i jordskred og flom utløst av kraftig regnvær i Ecuador julaften og første juledag.\n\nUværet har rammet kystregionen Esmeraldas nordvest i landet.\n\nRegnværet startet julaften og fortsatte første juledag. Det har utløst flom, jordskred, ødeleggelser på boliger og ført til stengte veier.\n\nEcuador\n\nEcuador er en republikk i nordvestlige del av Sør-Amerika, ved ekvator. Landet har i overkant av 16 millioner innbyggere. Landet har de siste årene blitt et viktig transittland for narkotikasmugling.",
+      "excerpt": "Minst 17 personer har mistet livet i jordskred og flom utløst av kraftig regnvær i Ecuador julaften og første juledag.\n\nUværet har rammet kystregionen Esmeraldas nordvest i landet.\n\nRegnværet startet julaften og fortsatte første juledag. Det har utløst flom, jordskred, ødeleggelser på boliger og...",
+      "image": "https://images.unsplash.com/photo-1582073389612-c18eb815b0e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyNjEwODJ8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/minst-17-dode-i-flom-i-ecuador-1.18098378",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-26T04:58:03.030Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798242288660.613,
       "title": "Nord-Kypros får regjering som støtter gjenforening",
       "slug": "nordkypros-fr-regjering-som-sttter-gjenforening",
@@ -623,38 +649,12 @@
       "fetched_at": "2026-12-21T04:31:50.825Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1797796208041.8699,
-      "title": "Senatet har godkjent eksportrestriksjoner på databrikker til Kina",
-      "slug": "senatet-har-godkjent-eksportrestriksjoner-p-databrikker-til-",
-      "content": "Senatet har godkjent tre lovforslag som skal begrense eksporten av databrikker til blant annet Kina. Mandag skal forslagene stemmes over i Representantenes hus.\n\nUtfallet i Representantenes hus er fortsatt usikkert, skriver nyhetsbyrået AFP.\n\nUSA vil få bedre kontroll over eksporten av databrikker i kjølvannet av Nvidia-skandalen. Skandalen startet med toppsjef Jensen Huangs utroskapsavsløring med en kvinne som er anklaget for å være kinesisk spion. Både kvinnen og kinesiske myndigheter avviser spionanklagene.\n\nDersom lovforslagene trer i kraft, kommer det trolig til å provosere Kina.",
-      "excerpt": "Senatet har godkjent tre lovforslag som skal begrense eksporten av databrikker til blant annet Kina. Mandag skal forslagene stemmes over i Representantenes hus.\n\nUtfallet i Representantenes hus er fortsatt usikkert, skriver nyhetsbyrået AFP.\n\nUSA vil få bedre kontroll over eksporten av databrikker...",
-      "image": "https://images.unsplash.com/photo-1731779455735-7b9675d9e028?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3OTYyMDd8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/senatet-har-godkjent-eksportrestriksjoner-pa-databrikker-til-kina-1.18097826",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-20T19:50:08.041Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1797752565778.9082,
-      "title": "Flere henrettet for kirkeangrep i Jordan",
-      "slug": "flere-henrettet-for-kirkeangrep-i-jordan",
-      "content": "Jordan har tidlig søndag henrettet gjerningsmennene som sto bak det dødelige kirkeangrepet i landet i oktober.\n\nDet melder nyhetsbyrået Reuters, som viser til jordansk statlig fjernsyn.\n\nNi personer ble drept og 34 såret i angrepet, som jordanske myndigheter beskrev som en terrorhandling.\n\nIfølge AFP opplyser en talsperson for regjeringen at de terrordømte mennene ble hengt ved daggry i Sawaqa-fengselet.\n\nJordan\n\nMange er drept og såret etter et angrep mot en kirke i Jordan. Gjerningspersonene er fortsatt på frifot.",
-      "excerpt": "Jordan har tidlig søndag henrettet gjerningsmennene som sto bak det dødelige kirkeangrepet i landet i oktober.\n\nDet melder nyhetsbyrået Reuters, som viser til jordansk statlig fjernsyn.\n\nNi personer ble drept og 34 såret i angrepet, som jordanske myndigheter beskrev som en terrorhandling.\n\nIfølge...",
-      "image": "https://images.unsplash.com/photo-1697308364285-994346ce5e9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc3NTI1NjV8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/flere-henrettet-for-kirkeangrep-i-jordan-1.18097789",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-20T07:42:45.778Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4658,
+    "totalFetched": 4660,
     "totalPublished": 77,
-    "lastFetch": "2026-12-25T23:44:50.149Z",
+    "lastFetch": "2026-12-26T04:58:06.243Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
