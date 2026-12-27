@@ -1,6 +1,19 @@
 {
   "articles": [
     {
+      "id": 1798397031048.3418,
+      "title": "Elleve drept i angrep i Jemen",
+      "slug": "elleve-drept-i-angrep-i-jemen",
+      "content": "Elleve er drept og 21 er såret i Jemen i det som ifølge houthi-drevet TV var et saudiarabisk angrep mot et marked i regionen Taiz.\n\nSaudi-Arabia har foreløpig ikke besvart Reuters' henvendelse om en kommentar. Tidligere har de uttalt at den saudiledede koalisjonen som kriger mot den Iran-allierte houthi-militsen tar alle mulige grep for å unngå sivile dødsfall.\n\nJemen\n\nDen blodige borgerkrigen i Jemen startet i 2014 da Houthi-geriljaen tok hovedstaden Sana. Det førte til at en koalisjon ledet av Saudi-Arabia intervenerte for å støtte den internasjonalt anerkjente regjeringen.",
+      "excerpt": "Elleve er drept og 21 er såret i Jemen i det som ifølge houthi-drevet TV var et saudiarabisk angrep mot et marked i regionen Taiz.\n\nSaudi-Arabia har foreløpig ikke besvart Reuters' henvendelse om en kommentar. Tidligere har de uttalt at den saudiledede koalisjonen som kriger mot den Iran-allierte...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/elleve-drept-i-angrep-i-jemen-1.18098567",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-27T18:43:51.048Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798375697164.4688,
       "title": "Antallet Ebola-tilfeller har nådd 14.000 i Kongo.",
       "slug": "antallet-ebolatilfeller-har-ndd-14000-i-kongo",
@@ -636,25 +649,12 @@
       "fetched_at": "2026-12-22T13:38:50.852Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1797946729377.8335,
-      "title": "Forventer økning i boligprisen neste år",
-      "slug": "forventer-kning-i-boligprisen-neste-r",
-      "content": "Eiendom Norge tror at boligprisene vil stige med 2 prosent i 2027. Det kom frem da Eiendom Norge tirsdag la frem sine prognoser for boligmarkedet i 2027.\n\nI forkant av pressekonferansen spådde både Norske Boligbyggelag (NBBL) og DNB Eiendom at boligprisene skal øke i 2027. De mener at veksten kommer til å være henholdsvis 3 og 2,5 prosent.\n\nI 2026 var det en nedgang i boligprisene for første gang siden 2017, melder NTB.\n\nBoligmarkedet\n\nBoligprisene i Norge måles av bransjeorganisasjonen Eiendom Norge, som presenterer boligprisstatistikk hver måned. Boligprisene er historisk høye flere steder i Norge og i landet generelt.",
-      "excerpt": "Eiendom Norge tror at boligprisene vil stige med 2 prosent i 2027. Det kom frem da Eiendom Norge tirsdag la frem sine prognoser for boligmarkedet i 2027.\n\nI forkant av pressekonferansen spådde både Norske Boligbyggelag (NBBL) og DNB Eiendom at boligprisene skal øke i 2027. De mener at veksten...",
-      "image": "https://images.unsplash.com/photo-1697650041996-46f2ab2e415f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTc5NDY3Mjl8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/forventer-okning-i-boligprisen-neste-ar-1.18098038",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-22T13:38:49.377Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4673,
+    "totalFetched": 4674,
     "totalPublished": 77,
-    "lastFetch": "2026-12-27T12:48:18.610Z",
+    "lastFetch": "2026-12-27T18:43:52.581Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
