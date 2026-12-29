@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1798585935927.5952,
+      "title": "Kontroll på brann i propantank ved hotell",
+      "slug": "kontroll-p-brann-i-propantank-ved-hotell",
+      "content": "Brannvesenet har flytta propantanken som brann utanfor eit hotell i Øygarden, melder politiet.\n\nDet er snakk om ei 10 kilos komposittflaske med propan som sto utandørs.\n\nBrannvesenet vil la gassen brenne ut kontrollert i god avstand til bygget.\n\nDei rundt 150 personane som blei evakuerte frå hotellet, har no fått kome tilbake.",
+      "excerpt": "Brannvesenet har flytta propantanken som brann utanfor eit hotell i Øygarden, melder politiet.\n\nDet er snakk om ei 10 kilos komposittflaske med propan som sto utandørs.\n\nBrannvesenet vil la gassen brenne ut kontrollert i god avstand til bygget.\n\nDei rundt 150 personane som blei evakuerte frå...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/kontroll-pa-brann-i-propantank-ved-hotell-1.18098938",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-29T23:12:15.927Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798585934164.2517,
+      "title": "USA forlenger flyforbodet over Cuba",
+      "slug": "usa-forlenger-flyforbodet-over-cuba",
+      "content": "USA utvidar forbodet mot amerikanske kommersielle flygingar over Cuba.\n\nForbodet blei først forlenga til klokka 20 norsk tid tysdag, men blei seinare utvida til same tid onsdag kveld.\n\nGrunnen til at forbodet er innført er USAs angrep på Cuba natt til måndag.\n\nEU har gjeve europeiske flyselskap forbod mot flygingar innanfor cubanske luftrom fram til 4. januar.",
+      "excerpt": "USA utvidar forbodet mot amerikanske kommersielle flygingar over Cuba.\n\nForbodet blei først forlenga til klokka 20 norsk tid tysdag, men blei seinare utvida til same tid onsdag kveld.\n\nGrunnen til at forbodet er innført er USAs angrep på Cuba natt til måndag.\n\nEU har gjeve europeiske flyselskap...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/usa-forlenger-flyforbodet-over-cuba-1.18098940",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-29T23:12:14.164Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798585932375.5322,
+      "title": "AFP: Flere smell hørt i Kyiv",
+      "slug": "afp-flere-smell-hrt-i-kyiv",
+      "content": "Det er hørt flere smell i Ukrainas hovedstad Kyiv, melder nyhetsbyrået AFP.\n\nFolk skal ha hørt minst fire store drønn like etter midnatt lokal tid.\n\nDet ukrainske militæret har advart om fare for russiske missilangrep.\n\nIfølge president Volodymyr Zelenskyj planlegger Russland et større angrep før en nyttårsvåpenhvile trer i kraft onsdag kveld.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
+      "excerpt": "Det er hørt flere smell i Ukrainas hovedstad Kyiv, melder nyhetsbyrået AFP.\n\nFolk skal ha hørt minst fire store drønn like etter midnatt lokal tid.\n\nDet ukrainske militæret har advart om fare for russiske missilangrep.\n\nIfølge president Volodymyr Zelenskyj planlegger Russland et større angrep før...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/afp_-flere-smell-hort-i-kyiv-1.18098945",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-29T23:12:12.375Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798566338100.4702,
       "title": "Spansk opposisjonsleder nomineres som statsminister",
       "slug": "spansk-opposisjonsleder-nomineres-som-statsminister",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-25T05:40:13.072Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1798177211326.062,
-      "title": "Brann i et søppelanlegg i Troms",
-      "slug": "brann-i-et-sppelanlegg-i-troms",
-      "content": "Nødetatene rykket ut til en brann i et søppelanlegg på Skattøra i Troms natt til første juledag.\n\nBrannvesenet har kontroll på brannen men vil fortsatt jobbe med slukking utover morgenen, opplyser operasjonsleder Robin Åsheim Lindberg ved Troms politidistrikt.",
-      "excerpt": "Nødetatene rykket ut til en brann i et søppelanlegg på Skattøra i Troms natt til første juledag.\n\nBrannvesenet har kontroll på brannen men vil fortsatt jobbe med slukking utover morgenen, opplyser operasjonsleder Robin Åsheim Lindberg ved Troms politidistrikt.",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/brann-i-et-soppelanlegg-i-troms--1.18098314",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-25T05:40:11.326Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798156649250.0105,
-      "title": "Knivstikking på Oslo S",
-      "slug": "knivstikking-p-oslo-s",
-      "content": "Politiet rykte julaftan ut til Oslo S etter melding om at ein person hadde blitt stukken med kniv.\n\n– Vi har undersøkt den fornærma, og berre funne lettare skadar, skriv politiet i loggen.\n\nDei søker no etter ein eller fleire gjerningspersonar.",
-      "excerpt": "Politiet rykte julaftan ut til Oslo S etter melding om at ein person hadde blitt stukken med kniv.\n\n– Vi har undersøkt den fornærma, og berre funne lettare skadar, skriv politiet i loggen.\n\nDei søker no etter ein eller fleire gjerningspersonar.",
-      "image": "https://images.unsplash.com/photo-1698083781385-a8a7069c5cae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxNTY2NDl8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/knivstikking-pa-oslo-s-1.18098300",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-24T23:57:29.250Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798141791703.5806,
-      "title": "Hus nedbrent i Telemark",
-      "slug": "hus-nedbrent-i-telemark",
-      "content": "En enebolig i Hjartdal kommune i Telemark er nedbrent. Beboeren kom fra det uten alvorlige fysiske skader.\n\nNødetatene ble varslet om en overtent enebolig i 15.30-tiden julaften.\n\n– Huset er brent ned, og brannvesenet jobber med å sørge for at det ikke sprer seg, skriver operasjonsleder Ståle Olstad Fuglaas i politiloggen.\n\nAdressens beboer får tilsyn av helsepersonell, men det er ikke meldt om alvorlige personskader.",
-      "excerpt": "En enebolig i Hjartdal kommune i Telemark er nedbrent. Beboeren kom fra det uten alvorlige fysiske skader.\n\nNødetatene ble varslet om en overtent enebolig i 15.30-tiden julaften.\n\n– Huset er brent ned, og brannvesenet jobber med å sørge for at det ikke sprer seg, skriver operasjonsleder Ståle...",
-      "image": "https://images.unsplash.com/photo-1651837063913-7ca672ca539c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgxNDE3OTF8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/hus-nedbrent-i-telemark-1.18098290",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-24T19:49:51.703Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4695,
+    "totalFetched": 4698,
     "totalPublished": 77,
-    "lastFetch": "2026-12-29T17:45:39.832Z",
+    "lastFetch": "2026-12-29T23:12:17.336Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
