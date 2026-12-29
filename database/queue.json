@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1798535557285.962,
+      "title": "Forsinkelser og innstillinger i togtrafikken",
+      "slug": "forsinkelser-og-innstillinger-i-togtrafikken",
+      "content": "En feil på en sporveksel ved Strømmen i Akershus fører til forsinkelser og innstillinger i togtrafikken på Hovedbanen tirsdag morgen og formiddag.\n\nFeilen gjør at færre spor er i bruk på strekningen mellom Strømmen og Lillestrøm.\n\n– Vi jobber med å rette feilen, skriver Bane Nor i en trafikkmelding. Bane Nor varsler en ny oppdatering klokken 11.",
+      "excerpt": "En feil på en sporveksel ved Strømmen i Akershus fører til forsinkelser og innstillinger i togtrafikken på Hovedbanen tirsdag morgen og formiddag.\n\nFeilen gjør at færre spor er i bruk på strekningen mellom Strømmen og Lillestrøm.\n\n– Vi jobber med å rette feilen, skriver Bane Nor i en...",
+      "image": "https://images.unsplash.com/photo-1616263675956-c81aca7fbd76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1MzU1NTd8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/forsinkelser-og-innstillinger-i-togtrafikken-1.18098788",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-29T09:12:37.285Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798535555696.969,
+      "title": "Italia kritiserer USA for angrepet på Cuba",
+      "slug": "italia-kritiserer-usa-for-angrepet-p-cuba",
+      "content": "– USAs sikkerhetsbekymringer rundt Cuba kan ikke løses gjennom militære aksjoner.\n\nDet sa Italias utenriksminister tirsdag, og oppfordret Washington til å gjenopprette kontakten med regjeringen i Havanna, skriver Reuters.\n\n– USAs bekymringer må håndteres i samsvar med folkeretten, sa utenriksminister Antonio Tajani til Senatet, og la til at «verden trenger ikke enda en konflikt».\n\n– Vi er venner og allierte av USA, men det betyr ikke at vi avstår fra å uttrykke uenighet når det er nødvendig, sa han.\n\nUSA\n\nFra 20. januar 2025 er Donald Trump igjen president i USA, hvor det bor mer enn 330 millioner mennesker fordelt på 50 stater.",
+      "excerpt": "– USAs sikkerhetsbekymringer rundt Cuba kan ikke løses gjennom militære aksjoner.\n\nDet sa Italias utenriksminister tirsdag, og oppfordret Washington til å gjenopprette kontakten med regjeringen i Havanna, skriver Reuters.\n\n– USAs bekymringer må håndteres i samsvar med folkeretten, sa...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/italia-kritiserer-usa-for-angrepet-pa-cuba--1.18098792",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-29T09:12:35.696Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798535554011.2158,
+      "title": "Delvis strømløst etter angrep i Ukraina",
+      "slug": "delvis-strmlst-etter-angrep-i-ukraina",
+      "content": "Forbrukere i ni ukrainske regioner ble delvis stående uten strøm etter russiske angrep i natt og i morges.\n\nDet opplyser energidepartementet i landet tirsdag, melder Reuters.\n\nDepartementet sier situasjonen i hovedstaden Kyiv og Kyiv-regionen fortsatt er vanskelig, der nettoperatørene «betydelig» begrenser strømforsyningen til regionen og gjennomfører nødutkoblinger.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
+      "excerpt": "Forbrukere i ni ukrainske regioner ble delvis stående uten strøm etter russiske angrep i natt og i morges.\n\nDet opplyser energidepartementet i landet tirsdag, melder Reuters.\n\nDepartementet sier situasjonen i hovedstaden Kyiv og Kyiv-regionen fortsatt er vanskelig, der nettoperatørene «betydelig»...",
+      "image": "https://images.unsplash.com/photo-1658557728785-f47d86f58752?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg1MzU1NTN8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/delvis-stromlost-etter-angrep-i-ukraina-1.18098797",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-29T09:12:34.011Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798504175073.3936,
       "title": "Zelenskyj: Russland har planar om stort angrep",
       "slug": "zelenskyj-russland-har-planar-om-stort-angrep",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-24T05:16:11.230Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1798089369744.9119,
-      "title": "SpaceX bekrefter å ha begrenset Starlink-hastigheten i Ukraina",
-      "slug": "spacex-bekrefter-ha-begrenset-starlinkhastigheten-i-ukraina",
-      "content": "SpaceX bekrefter at det var selskapet selv som begrenset hastigheten på det ukrainske militærets bruk av Starlink-satellittjenesten.\n\nUkrainske myndigheter sa i oktober at hastigheten på Starlinks internettjeneste var blitt satt ned og at det vanskeliggjorde luftvernets evne til å avskjære russiske droner.\n\nUttalelsene fra Ukraina førte til at amerikanske folkevalgte krevde oppklaring og svar på hvem som beordret hastighetsreduksjonen.\n\nI et blogginnlegg lillejulaften skriver SpaceX at satellittforbindelsen som det ukrainske forsvaret benytter, er del av en kontrakt med det amerikanske luftforsvaret og at avtalen dekker aktivitet på land og til sjøs, ikke «dronekrigføring».",
-      "excerpt": "SpaceX bekrefter at det var selskapet selv som begrenset hastigheten på det ukrainske militærets bruk av Starlink-satellittjenesten.\n\nUkrainske myndigheter sa i oktober at hastigheten på Starlinks internettjeneste var blitt satt ned og at det vanskeliggjorde luftvernets evne til å avskjære russiske...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/spacex-bekrefter-a-ha-begrenset-starlink-hastigheten-i-ukraina-1.18098238",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-24T05:16:09.744Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798089368248.5005,
-      "title": "Minst elleve døde i bussulykke i Mexico",
-      "slug": "minst-elleve-dde-i-bussulykke-i-mexico",
-      "content": "Minst elleve personer mistet livet da en minibuss kjørte utfor veien i den mexicanske delstaten Chiapas.\n\nÅtte andre ble alvorlig skadet i ulykken, ifølge tall fra lokale myndigheter.\n\nUlykken skjedde lillejulaften i et fjellområde i den sørlige delstaten, nær byen Unión Juárez, som igjen ligger like ved grensen til Guatemala.\n\n– Sjåføren prøvde å svinge unna et hull i veien og mistet kontrollen. Bremsene sviktet og han prøvde å manøvrere, men klarte det ikke, sier en representant for delstatsmyndighetene. (NTB)\n\nMexico\n\nDet er kaos i gatene i Mexico etter drapet på en kartelleder fra JNG, en av de mektigste og raskest voksende kriminelle organisasjonene i Mexico.",
-      "excerpt": "Minst elleve personer mistet livet da en minibuss kjørte utfor veien i den mexicanske delstaten Chiapas.\n\nÅtte andre ble alvorlig skadet i ulykken, ifølge tall fra lokale myndigheter.\n\nUlykken skjedde lillejulaften i et fjellområde i den sørlige delstaten, nær byen Unión Juárez, som igjen ligger...",
-      "image": "https://images.unsplash.com/photo-1774258003418-ea465e30a25c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwODkzNjh8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/minst-elleve-dode-i-bussulykke-i-mexico-1.18098239",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-24T05:16:08.248Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798065564805.0437,
-      "title": "Fly måtte avbryte takeoff på Oslo lufthavn",
-      "slug": "fly-mtte-avbryte-takeoff-p-oslo-lufthavn",
-      "content": "Et fly med over 180 passasjerer har avbrutt take off og foretatt en kraftig oppbremsing, melder politiet.\n\nDet er satt full beredskap. Nødetatene er fremme ved flyet.\n\nFlyet blir ført videre for evakuering på egnet sted.",
-      "excerpt": "Et fly med over 180 passasjerer har avbrutt take off og foretatt en kraftig oppbremsing, melder politiet.\n\nDet er satt full beredskap. Nødetatene er fremme ved flyet.\n\nFlyet blir ført videre for evakuering på egnet sted.",
-      "image": "https://images.unsplash.com/photo-1659628241351-e344b9ae443d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgwNjU1NjR8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/fly-matte-avbryte-takeoff-pa-oslo-lufthavn-1.18098216",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-23T22:39:24.805Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4689,
+    "totalFetched": 4692,
     "totalPublished": 77,
-    "lastFetch": "2026-12-29T00:29:36.811Z",
+    "lastFetch": "2026-12-29T09:12:38.667Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
