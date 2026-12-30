@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1798662898850.6775,
+      "title": "Trump og Putin snakka saman om Ukraina-krigen",
+      "slug": "trump-og-putin-snakka-saman-om-ukrainakrigen",
+      "content": "Russlands president Vladimir Putin og USAs president Donald Trump har snakka saman om krigen i Ukraina på telefon onsdag, melder Reuters.\n\nTrump meiner Putin har eit ønske om å avslutte krigen.\n\n– Eg har ei sterk kjensle om at president Putin har lyst til å få ein slutt på krigen og få fred. Dei europeiske leiarane ønsker også fred – det er ein sterk kombinasjon, skreiv Trump på Truth Social.\n\nIfølge Putins rådgjevar Yuri Ushakov arbeider dei amerikanske utsendingane Steve Witkoff og Jared Kushner med å få i stand ein ny runde med fredssamtalar mellom Russland og Ukraina i Abu Dhabi i januar.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
+      "excerpt": "Russlands president Vladimir Putin og USAs president Donald Trump har snakka saman om krigen i Ukraina på telefon onsdag, melder Reuters.\n\nTrump meiner Putin har eit ønske om å avslutte krigen.\n\n– Eg har ei sterk kjensle om at president Putin har lyst til å få ein slutt på krigen og få fred. Dei...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/trump-og-putin-snakka-saman-om-ukraina-krigen-1.18099051",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-30T20:34:58.851Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798662897356.692,
+      "title": "Bolsonaro får ikkje mildare straff",
+      "slug": "bolsonaro-fr-ikkje-mildare-straff",
+      "content": "Ein høgsterettsdommar i Brasil har avvist kravet frå tidlegare president Jair Bolsonaro om lågare straff.\n\nBolsonaro er dømd til 27 år i fengsel for å ha planlagt eit kuppforsøk mot Luiz Inacio Lula da Silva etter at han tapte valet i 2022.\n\nBrasil\n\nPresident Lula da Silva vant presidentvalget i Brasil i oktober og ble innsatt 1. januar 2023. 8. januar gikk støttespillere av tidligere president Jair Bolsonaro til angrep på Kongressen, presidentpalasset og høyesterett i hoevdstaden Brasília.",
+      "excerpt": "Ein høgsterettsdommar i Brasil har avvist kravet frå tidlegare president Jair Bolsonaro om lågare straff.\n\nBolsonaro er dømd til 27 år i fengsel for å ha planlagt eit kuppforsøk mot Luiz Inacio Lula da Silva etter at han tapte valet i 2022.\n\nBrasil\n\nPresident Lula da Silva vant presidentvalget i...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/bolsonaro-far-ikkje-mildare-straff-1.18099064",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-30T20:34:57.356Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798662895819.2725,
+      "title": "Nesten hele Kyiv uten strøm",
+      "slug": "nesten-hele-kyiv-uten-strm",
+      "content": "Russiske angrep har gjort at nesten hele Kyiv er uten strøm onsdag kveld, bare timer før neste runde av våpenhvilen skal trå i kraft.\n\nI en kunngjøring fra DTEK, det største strømselskapet, heter det at sju av Kyivs ti distrikter er uten strøm.\n\n– Kyiv by og Kyiv-regionen opplever store bortfall av strøm. Årsaken er krisen som er et resultat av angrepene, heter det.\n\nDTEK sier at reparasjonsteam arbeider for fullt for å stabilisere strømforsyningen så raskt som overhodet mulig.\n\nDe russiske angrepene er, som under tidligere vintre, spesielt rettet mot kraftstasjoner og strømnett.\n\nDen siste angrepsbølgen skjedde bare timer før den andre av tre avtalte perioder med våpenhvile skulle trå i kraft ved midnatt Moskva-tid natt til torsdag.\n\nPresident Volodymyr Zelenskyj skriver på Telegram at de russiske droneangrepene har pågått hele dagen og at målene er de ulike komponentene som strømforsyningen består av.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
+      "excerpt": "Russiske angrep har gjort at nesten hele Kyiv er uten strøm onsdag kveld, bare timer før neste runde av våpenhvilen skal trå i kraft.\n\nI en kunngjøring fra DTEK, det største strømselskapet, heter det at sju av Kyivs ti distrikter er uten strøm.\n\n– Kyiv by og Kyiv-regionen opplever store bortfall av...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/nesten-hele-kyiv-uten-strom-1.18099092",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-30T20:34:55.819Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798638509151.0266,
       "title": "Alvorlig arbeidsulykke i Glomfjord",
       "slug": "alvorlig-arbeidsulykke-i-glomfjord",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-25T23:44:47.085Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1798242285563.9702,
-      "title": "Meldinger om eksplosjoner i Kyiv",
-      "slug": "meldinger-om-eksplosjoner-i-kyiv",
-      "content": "Det blir meldt om eksplosjoner i hovedstaden Kyiv i Ukraina sent fredag kveld, ifølge byens ordfører Vitalij Klitsjko på meldingstjenesten Telegram.\n\nHovedstaden er under ballistisk angrep, opphold dere i tilfluktsrom, skriver han.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
-      "excerpt": "Det blir meldt om eksplosjoner i hovedstaden Kyiv i Ukraina sent fredag kveld, ifølge byens ordfører Vitalij Klitsjko på meldingstjenesten Telegram.\n\nHovedstaden er under ballistisk angrep, opphold dere i tilfluktsrom, skriver han.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene...",
-      "image": "https://images.unsplash.com/photo-1630015009109-5c2c5f7ebbff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyNDIyODV8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/meldinger-om-eksplosjoner-i-kyiv--1.18098371",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-25T23:44:45.564Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798227396108.7993,
-      "title": "Minst 19 omkom under matutdeling i Nigeria 1. juledag, ifølge politiet",
-      "slug": "minst-19-omkom-under-matutdeling-i-nigeria-1-juledag-iflge-p",
-      "content": "Minst 19 mennesker mistet livet i trengselen som oppsto da folkemengder samlet seg for å få utdelt mat i Calabar sør i Nigeria 1. juledag, ifølge politiet.\n\nBlant de omkomne var 15 kvinner, tre menn og et barn. Det opplyser politiet i Calabar, som er delstatshovestaden i Cross River i den oljerike nigerdelta-regionen.\n\nTolv andre ble skadet i hendelsen, som fant sted da mange mennesker møtte opp for å få mat og andre varer på et veldedighetsarrangement i forbindelse med julehøytiden.\n\n– En skrekkinjagende påminnelse om at den pågående økonomiske krisen har forverret omfanget av matsikkerhet blant dem som lever i fattigdom, sier Amnesty International i Nigeria i en kommentar til tragedien.\n\nNigeria\n\nNigeria er både den største økonomien og det mest folkerike landet i Afrika med en befolkning på over 200 millioner. Landet er et demokrati, men er preget av ulikhet. Nord i Nigeria skaper islamistgruppen Boko Haram stor uro.",
-      "excerpt": "Minst 19 mennesker mistet livet i trengselen som oppsto da folkemengder samlet seg for å få utdelt mat i Calabar sør i Nigeria 1. juledag, ifølge politiet.\n\nBlant de omkomne var 15 kvinner, tre menn og et barn. Det opplyser politiet i Calabar, som er delstatshovestaden i Cross River i den oljerike...",
-      "image": "https://images.unsplash.com/photo-1654489519380-df012c053367?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyMjczOTZ8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/minst-19-omkom-under-matutdeling-i-nigeria-1.-juledag_-ifolge-politiet-1.18098333",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-25T19:36:36.108Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798227394488.7446,
-      "title": "Dataangrep hos Helsenorge-leverandør – pasientinfo kan være på avveie",
-      "slug": "dataangrep-hos-helsenorgeleverandr-pasientinfo-kan-vre-p-avv",
-      "content": "En leverandør som sender sms-meldinger til pasienter som benytter e-behandling, er blitt utsatt for et dataangrep, melder Helsenorge. Opplysninger om pasienter kan være på avveie.\n\nDet opplyser alle de fire regionale helseforetakende i likelydende pressemeldinger første juledag.\n\nBåde telefonnumre og innhold i meldinger til pasienter kan være lekket.",
-      "excerpt": "En leverandør som sender sms-meldinger til pasienter som benytter e-behandling, er blitt utsatt for et dataangrep, melder Helsenorge. Opplysninger om pasienter kan være på avveie.\n\nDet opplyser alle de fire regionale helseforetakende i likelydende pressemeldinger første juledag.\n\nBåde telefonnumre...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/dataangrep-hos-helsenorge-leverandor-_-pasientinfo-kan-vaere-pa-avveie-1.18098342",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-25T19:36:34.488Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4703,
+    "totalFetched": 4706,
     "totalPublished": 77,
-    "lastFetch": "2026-12-30T13:48:30.809Z",
+    "lastFetch": "2026-12-30T20:35:00.138Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
