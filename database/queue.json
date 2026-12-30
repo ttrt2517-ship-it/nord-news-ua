@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1798638509151.0266,
+      "title": "Alvorlig arbeidsulykke i Glomfjord",
+      "slug": "alvorlig-arbeidsulykke-i-glomfjord",
+      "content": "En person sendt til sykehus etter det politiet beskriver som en alvorlig arbeidsulykke i Glomfjord i Meløy kommune i Nordland.\n\n– Den skadde er fraktet med helikopter til sykehus i Bodø og skal ha vært ved bevissthet da ambulanse kom fram til stedet, opplyser operasjonsleder Thomas Jarnæs Coe i politiloggen.\n\nPersonen skal ha falt fra en høyde og ulykken fremstår som alvorlig, ifølge politiet.\n\nPolitiet meldte om ulykken like etter klokka 12.30.",
+      "excerpt": "En person sendt til sykehus etter det politiet beskriver som en alvorlig arbeidsulykke i Glomfjord i Meløy kommune i Nordland.\n\n– Den skadde er fraktet med helikopter til sykehus i Bodø og skal ha vært ved bevissthet da ambulanse kom fram til stedet, opplyser operasjonsleder Thomas Jarnæs Coe i...",
+      "image": "https://images.unsplash.com/photo-1582753799950-e73309a50b3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2Mzg1MDl8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/alvorlig-arbeidsulykke-i-glomfjord-1.18098995",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-30T13:48:29.151Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798638507500.1714,
+      "title": "Flydubai-pilot stilles for retten etter angrepsforsøk",
+      "slug": "flydubaipilot-stilles-for-retten-etter-angrepsforsk",
+      "content": "Påtalemyndigheten i De forente arabiske emirater stiller en omansk annenpilot i Flydubai for retten for flykapring, drapsforsøk og fremming av terrorisme, skriver NTB.\n\nIfølge påtalemyndigheten skal mannen i september ha angrepet kapteinen med en nødøks og forsøkt å styrte et fly fra Dubai inn i Israels hovedflyplass.\n\nFlyet hadde 174 personer om bord og stupte 4900 meter på 30 sekunder i saudiarabisk luftrom før angriperen ble overmannet.",
+      "excerpt": "Påtalemyndigheten i De forente arabiske emirater stiller en omansk annenpilot i Flydubai for retten for flykapring, drapsforsøk og fremming av terrorisme, skriver NTB.\n\nIfølge påtalemyndigheten skal mannen i september ha angrepet kapteinen med en nødøks og forsøkt å styrte et fly fra Dubai inn i...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/flydubai-pilot-stilles-for-retten-etter-angrepsforsok-1.18099002",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-30T13:48:27.500Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798638505922.2,
+      "title": "Russiske medier: Krigsfangeutveksling med Ukraina er i gang",
+      "slug": "russiske-medier-krigsfangeutveksling-med-ukraina-er-i-gang",
+      "content": "Russland og Ukraina er i gang med en av de største krigsfangeutvekslingene hittil i krigen, ifølge russiske statlige medier.\n\nLandene skal etter planen utveksle 700 krigsfanger hver i timene før en midlertidig våpenhvile begynner. Den skal vare fra 31. desember til 2. januar.\n\nFangeutvekslingen kommer i kjølvannet av at over 2000 krigsfanger ble utvekslet mellom landene mellom 15. og 16. desember, skriver NTB.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
+      "excerpt": "Russland og Ukraina er i gang med en av de største krigsfangeutvekslingene hittil i krigen, ifølge russiske statlige medier.\n\nLandene skal etter planen utveksle 700 krigsfanger hver i timene før en midlertidig våpenhvile begynner. Den skal vare fra 31. desember til 2. januar.\n\nFangeutvekslingen...",
+      "image": "https://images.unsplash.com/photo-1732246059584-b9607a9d4bbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2Mzg1MDV8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/russiske-medier_-krigsfangeutveksling-med-ukraina-er-i-gang-1.18099016",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-30T13:48:25.922Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798608316020.9348,
       "title": "Kyiv: Flere skal være såret i luftangrep",
       "slug": "kyiv-flere-skal-vre-sret-i-luftangrep",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-25T19:36:34.488Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1798204517039.5693,
-      "title": "Ukraina: Fire såra i angrep i Zaporizjzja",
-      "slug": "ukraina-fire-sra-i-angrep-i-zaporizjzja",
-      "content": "Fire menneske såra i luftangrep i Zaporizjzja det siste døgnet, ifølge eit innlegg frå forsvarsråd Ivan Fedorov på meldingstenesta Telegram.\n\nHan skriv at det blei registrert 516 angrep mot 47 stader i og rundt byen.\n\nFørste juledag er den siste dagen av den første av tre korte våpenkviler mellom Russland og Ukraina i forbindelse med jule- og nyttårsfeiringa.\n\nDei neste to våpenkvilene gjeld frå 31. desember til 2. januar, og frå 6. til 8. januar.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
-      "excerpt": "Fire menneske såra i luftangrep i Zaporizjzja det siste døgnet, ifølge eit innlegg frå forsvarsråd Ivan Fedorov på meldingstenesta Telegram.\n\nHan skriv at det blei registrert 516 angrep mot 47 stader i og rundt byen.\n\nFørste juledag er den siste dagen av den første av tre korte våpenkviler mellom...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/ukraina_-fire-sara-i-angrep-i-zaporizjzja-1.18098316",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-25T13:15:17.039Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798204515497.3997,
-      "title": "Rykte ut etter funn av bil sjøen i Nordland",
-      "slug": "rykte-ut-etter-funn-av-bil-sjen-i-nordland",
-      "content": "Naudetatane rykte fredag morgon ut etter at det blei funne ein bil i sjøen i Herøy kommune i Nordland.\n\nPolitiet fekk melding om hendinga av forbipasserande fredag morgon.\n\nDykkarar frå brannvesenet gjorde eit søk i bilen, og kunne stadfeste at det ikkje var personar i bilen.\n\nPolitiet skriv i loggen at dei har kome i kontakt med bileigaren, som seier at det var han som køyrde, og at han var aleine i bilen.\n\nFøraren verkar å vere uskadd, men får tilsyn frå helsepersonell heime.\n\nPolitiet skriv at dei vil gjere undersøkingar for å finne ut kva som har skjedd.",
-      "excerpt": "Naudetatane rykte fredag morgon ut etter at det blei funne ein bil i sjøen i Herøy kommune i Nordland.\n\nPolitiet fekk melding om hendinga av forbipasserande fredag morgon.\n\nDykkarar frå brannvesenet gjorde eit søk i bilen, og kunne stadfeste at det ikkje var personar i bilen.\n\nPolitiet skriv i...",
-      "image": "https://images.unsplash.com/photo-1584300789093-877b1718f9dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyMDQ1MTV8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/rykte-ut-etter-funn-av-bil-sjoen-i-nordland-1.18098318",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-25T13:15:15.497Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798204513950.8223,
-      "title": "Stubb: Flygande objekt var truleg russisk",
-      "slug": "stubb-flygande-objekt-var-truleg-russisk",
-      "content": "Det flygande objektet som blei skote ned i Finland lille julaftan, var truleg russisk, seier presidenten Alexander Stubb, ifølge den finske kringkastaren YLE.\n\nSå langt er det ingen grunn til å tru at dette var ei bevisst handling retta mot Finland, sa Stubb på ein pressekonferanse fredag.\n\nFinske myndigheter sier de vil kalle inn den russiske ambassadøren på teppet etter hendelsen.",
-      "excerpt": "Det flygande objektet som blei skote ned i Finland lille julaftan, var truleg russisk, seier presidenten Alexander Stubb, ifølge den finske kringkastaren YLE.\n\nSå langt er det ingen grunn til å tru at dette var ei bevisst handling retta mot Finland, sa Stubb på ein pressekonferanse fredag.\n\nFinske...",
-      "image": "https://images.unsplash.com/photo-1612438107537-8db2e8abae8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyMDQ1MTN8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/stubb_-flygande-objekt-var-truleg-russisk-1.18098321",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-25T13:15:13.950Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4700,
+    "totalFetched": 4703,
     "totalPublished": 77,
-    "lastFetch": "2026-12-30T05:25:17.534Z",
+    "lastFetch": "2026-12-30T13:48:30.809Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
