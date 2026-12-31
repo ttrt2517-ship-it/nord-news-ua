@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1798683313252.5857,
+      "title": "Dovrebanen åpen igjen",
+      "slug": "dovrebanen-pen-igjen",
+      "content": "Feilen på Dovrebanen er rettet, opplyser Bane Nor sent onsdag kveld.\n\nTogtrafikken sto stille mellom Lillehammer og Moelv på grunn av problemene.\n\nMellom 200 og 300 passasjerer ble rammet av togstansen.\n\nKlokken 23.37 onsdag kveld skriver Bane Nor på sine nettsider at feilen er løst.\n\n– Feilen mellom Moelv og Lillehammer er rettet. Du må fortsatt regne med forsinkelser, heter det i en oppdatering fra Bane Nor.\n\nVær og trafikk i Norge\n\nSjekk lokalt værvarsel på yr.no og følg med på trafikkmeldingene når du skal ut å kjøre på dager med mye trafikk eller dårlig vær.",
+      "excerpt": "Feilen på Dovrebanen er rettet, opplyser Bane Nor sent onsdag kveld.\n\nTogtrafikken sto stille mellom Lillehammer og Moelv på grunn av problemene.\n\nMellom 200 og 300 passasjerer ble rammet av togstansen.\n\nKlokken 23.37 onsdag kveld skriver Bane Nor på sine nettsider at feilen er løst.\n\n– Feilen...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/dovrebanen-apen-igjen-1.18099097",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-31T02:15:13.253Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798683311746.158,
+      "title": "Trondheim: Bilbrann ved bilforretning",
+      "slug": "trondheim-bilbrann-ved-bilforretning",
+      "content": "Nødetatene har rykket ut etter meldinger om brann i flere parkerte biler utenfor en bilforretning i Trondheim.\n\nDet opplyser Trøndelag politidistrikt klokken 01.02 natt til torsdag.\n\n– Det kommer giftig røyk fra brannen. Beboere i nærheten bes om å lukke vindu, skriver operasjonsleder Svein Helgetun i politiloggen.\n\nDet brenner i tre til fem biler, opplyser politiet.\n\nNyhetssenter Trøndelag\n\nSiste nytt fra Trøndelag. Tips oss eller send bilder og video på https://bidra.nrk.no/trondelag/",
+      "excerpt": "Nødetatene har rykket ut etter meldinger om brann i flere parkerte biler utenfor en bilforretning i Trondheim.\n\nDet opplyser Trøndelag politidistrikt klokken 01.02 natt til torsdag.\n\n– Det kommer giftig røyk fra brannen. Beboere i nærheten bes om å lukke vindu, skriver operasjonsleder Svein...",
+      "image": "https://images.unsplash.com/photo-1667764849613-09368e100efc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg2ODMzMTF8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/trondheim_-bilbrann-ved-bilforretning-1.18099099",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-31T02:15:11.746Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798683310189.72,
+      "title": "Al Jazeera: TV-fotograf drept i Sudan",
+      "slug": "al-jazeera-tvfotograf-drept-i-sudan",
+      "content": "TV-fotografen Al-Tayeb Hassan er drept i et angrep i Sudan, melder nyhetskanalen Al Jazeera.\n\nHassan ble drept i et droneangrep på et hotell i byen Gedaref, sørøst i Sudan, melder kanalen.\n\nDet har vært sammenstøt de siste dagene nær grensebyen Gallabat, melder AFP.\n\nDet har vært borgerkrig i Sudan mellom militsgruppen RSF og den sudaneniske hæren siden 2023.\n\nSudan\n\nDet har vært krig i Sudan siden 15. april 2023. Da brøt det ut blodige kamper rundt hovedstaden Khartoum mellom regjeringsstyrker og den paramilitære gruppen RSF.",
+      "excerpt": "TV-fotografen Al-Tayeb Hassan er drept i et angrep i Sudan, melder nyhetskanalen Al Jazeera.\n\nHassan ble drept i et droneangrep på et hotell i byen Gedaref, sørøst i Sudan, melder kanalen.\n\nDet har vært sammenstøt de siste dagene nær grensebyen Gallabat, melder AFP.\n\nDet har vært borgerkrig i Sudan...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/al-jazeera_-tv-fotograf-drept-i-sudan-1.18099100",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-31T02:15:10.190Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798662898850.6775,
       "title": "Trump og Putin snakka saman om Ukraina-krigen",
       "slug": "trump-og-putin-snakka-saman-om-ukrainakrigen",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-26T04:58:04.815Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1798261083030.5203,
-      "title": "Minst 17 døde i flom i Ecuador",
-      "slug": "minst-17-dde-i-flom-i-ecuador",
-      "content": "Minst 17 personer har mistet livet i jordskred og flom utløst av kraftig regnvær i Ecuador julaften og første juledag.\n\nUværet har rammet kystregionen Esmeraldas nordvest i landet.\n\nRegnværet startet julaften og fortsatte første juledag. Det har utløst flom, jordskred, ødeleggelser på boliger og ført til stengte veier.\n\nEcuador\n\nEcuador er en republikk i nordvestlige del av Sør-Amerika, ved ekvator. Landet har i overkant av 16 millioner innbyggere. Landet har de siste årene blitt et viktig transittland for narkotikasmugling.",
-      "excerpt": "Minst 17 personer har mistet livet i jordskred og flom utløst av kraftig regnvær i Ecuador julaften og første juledag.\n\nUværet har rammet kystregionen Esmeraldas nordvest i landet.\n\nRegnværet startet julaften og fortsatte første juledag. Det har utløst flom, jordskred, ødeleggelser på boliger og...",
-      "image": "https://images.unsplash.com/photo-1582073389612-c18eb815b0e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgyNjEwODJ8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/minst-17-dode-i-flom-i-ecuador-1.18098378",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-26T04:58:03.030Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798242288660.613,
-      "title": "Nord-Kypros får regjering som støtter gjenforening",
-      "slug": "nordkypros-fr-regjering-som-sttter-gjenforening",
-      "content": "To partier som støtter en gjenforening av det delte Kypros, er fredag enige om å danne en ny regjering i den tyrkisk-kypriotiske republikken nord på øya.\n\nKypros har vært delt siden 1974, da Tyrkia invaderte og okkuperte den nordlige tredjedelen av øya som svar på et Aten-styrt gresk-kypriotisk kupp som søkte gjenforening med Hellas, melder AFP.\n\nDen tyrkiske republikken Nord-Kypros erklærte uavhengighet i 1983, men er kun anerkjent av Tyrkia. Republikken Kypros, som kontrollerer det gresk-kypriotisk-dominerte sør, er internasjonalt anerkjent og medlem av EU.",
-      "excerpt": "To partier som støtter en gjenforening av det delte Kypros, er fredag enige om å danne en ny regjering i den tyrkisk-kypriotiske republikken nord på øya.\n\nKypros har vært delt siden 1974, da Tyrkia invaderte og okkuperte den nordlige tredjedelen av øya som svar på et Aten-styrt gresk-kypriotisk...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/nord-kypros-far-regjering-som-stotter-gjenforening-1.18098345",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-25T23:44:48.660Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798242287085.8948,
-      "title": "Et russisk militærfly mistenkes for å ha krenket finsk luftrom fredag kveld",
-      "slug": "et-russisk-militrfly-mistenkes-for-ha-krenket-finsk-luftrom-",
-      "content": "Finland mistenker at et russisk militærfly har krenket finsk luftrom fredag kveld.\n\nIfølge forsvarsminister Antti Häkkänen (Kok) ble det umiddelbart igangsatt en etterforskning av den mistenkte territoriale krenkelsen.\n\n– Vi tar den mistenkte territoriale krenkelsen alvorlig, og en etterforskning er igangsatt umiddelbart, sier forsvarsministeren i en uttalelse, melder den finske avisen Helsingin Sanomat.\n\nTidligere fredag sa den finske presidenten Alexander Stubb at det trolig var et russisk missil som ble skutt ned over Finland lille julaften.",
-      "excerpt": "Finland mistenker at et russisk militærfly har krenket finsk luftrom fredag kveld.\n\nIfølge forsvarsminister Antti Häkkänen (Kok) ble det umiddelbart igangsatt en etterforskning av den mistenkte territoriale krenkelsen.\n\n– Vi tar den mistenkte territoriale krenkelsen alvorlig, og en etterforskning...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/et-russisk-militaerfly-mistenkes-for-a-ha-krenket-finsk-luftrom-fredag-kveld-1.18098351",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-25T23:44:47.085Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4706,
+    "totalFetched": 4709,
     "totalPublished": 77,
-    "lastFetch": "2026-12-30T20:35:00.138Z",
+    "lastFetch": "2026-12-31T02:15:14.691Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
