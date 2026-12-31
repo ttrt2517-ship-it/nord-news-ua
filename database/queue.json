@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1798746280789.2012,
+      "title": "Barn skal være drept av russisk angrep i Kharkiv",
+      "slug": "barn-skal-vre-drept-av-russisk-angrep-i-kharkiv",
+      "content": "Ordføreren i den ukrainske byen Kharkiv sier byen er angrepet to ganger av russiske droner under våpenhvilen nyttårsaften.\n\nEtt barn skal ha blitt drept i angrepet som var rettet mot en bil, skriver Ihor Terekhov på Telegram.\n\nOgså fra russisk hold kommer det beskyldninger om brudd på våpenhvilen fra Ukraina.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
+      "excerpt": "Ordføreren i den ukrainske byen Kharkiv sier byen er angrepet to ganger av russiske droner under våpenhvilen nyttårsaften.\n\nEtt barn skal ha blitt drept i angrepet som var rettet mot en bil, skriver Ihor Terekhov på Telegram.\n\nOgså fra russisk hold kommer det beskyldninger om brudd på våpenhvilen...",
+      "image": "https://images.unsplash.com/photo-1664790660158-8470f8bc548c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NDYyODB8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/barn-skal-vaere-drept-av-russisk-angrep-i-kharkiv-1.18099144",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-31T19:44:40.789Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798746279247.872,
+      "title": "Mann flys til sykehus etter snøscooterulykke på Røros",
+      "slug": "mann-flys-til-sykehus-etter-snscooterulykke-p-rros",
+      "content": "Politiet har blitt varslet om en ulykke med snøscooter på Røros.\n\nKlokken 15.22 skriver politiet at mannen i 30-årene som kjørte snøscooteren blir flydd til sykehus i luftambulanse.\n\nDet er ikke kjent hvor hardt skadet føreren av snøscooteren er. Helsepersonell har kommet frem til stedet.",
+      "excerpt": "Politiet har blitt varslet om en ulykke med snøscooter på Røros.\n\nKlokken 15.22 skriver politiet at mannen i 30-årene som kjørte snøscooteren blir flydd til sykehus i luftambulanse.\n\nDet er ikke kjent hvor hardt skadet føreren av snøscooteren er. Helsepersonell har kommet frem til stedet.",
+      "image": "https://images.unsplash.com/photo-1661698048195-08e74015713b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NDYyNzl8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/mann-flys-til-sykehus-etter-snoscooterulykke-pa-roros-1.18099147",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-31T19:44:39.247Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798746277640.5056,
+      "title": "Kong Frederik: Danmark står sterkere etter Grønland-avtale",
+      "slug": "kong-frederik-danmark-str-sterkere-etter-grnlandavtale",
+      "content": "I sin nyttårstale sier kong Frederik av Danmark at landet står sterkere etter at det ble inngått en avtale med USA om Grønland.\n\nEuropa sto sammen da meldingene om en amerikansk overtakelse av Grønland igjen begynte å komme, sa danskekongen.\n\n– Presset utenfra testet Europas evne til å stå sammen. Presset innenfra testet Natos evne til det samme, sa han med henvisning til Donald Trumps gjentatte trusler om å ville ta over Grønland.\n\nEtter lange forhandlinger ble det omsider enighet om en avtale som sikret Grønlands uavhengighet. (NTB)\n\nGrønland\n\nGrønland er en del av Danmark, men har selvstyre. Landet har den siste tiden vært under stort press etter at Donald Trump har truet med at USA skal overta øya.",
+      "excerpt": "I sin nyttårstale sier kong Frederik av Danmark at landet står sterkere etter at det ble inngått en avtale med USA om Grønland.\n\nEuropa sto sammen da meldingene om en amerikansk overtakelse av Grønland igjen begynte å komme, sa danskekongen.\n\n– Presset utenfra testet Europas evne til å stå sammen....",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/kong-frederik_-danmark-star-sterkere-etter-gronland-avtale-1.18099152",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2026-12-31T19:44:37.640Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798718305824.5186,
       "title": "Over 20 døde i bussulykke i Tyrkia",
       "slug": "over-20-dde-i-bussulykke-i-tyrkia",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-26T23:26:00.923Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1798327559267.7942,
-      "title": "Kraftig boligbrann i Risør",
-      "slug": "kraftig-boligbrann-i-risr",
-      "content": "Nødetatene har rykket ut til melding om brann i bolig i Risør lørdag kveld. Boligen skal overtent, melder Agder politidistrikt klokken 23.00.\n\nEn halv time senere blir det rapportert om at bygget har rast sammen.\n\n– Foreløpige opplysninger gitt til politiet tilsier at det ikke skal ha vært personer til stedet i bygningen, melder operasjonsleder André Mørch.",
-      "excerpt": "Nødetatene har rykket ut til melding om brann i bolig i Risør lørdag kveld. Boligen skal overtent, melder Agder politidistrikt klokken 23.00.\n\nEn halv time senere blir det rapportert om at bygget har rast sammen.\n\n– Foreløpige opplysninger gitt til politiet tilsier at det ikke skal ha vært personer...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/kraftig-boligbrann-i-risor-1.18098485",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-26T23:25:59.267Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798310395734.733,
-      "title": "Mange utan straum i Ukraina",
-      "slug": "mange-utan-straum-i-ukraina",
-      "content": "Kort tid etter at den første av tre planlagde våpenkviler var over, påførte russiske angrep store skadar på infrastrukturen i hovudstaden i Ukraina, ifølgje president Volodymyr Zelenskyj.\n\n– Kraftverk, straumnettet og éin av pumpestasjonane som forsyner Kyiv med vatn, vart trefte. Minst 3000 bustadblokker i Kyiv er utan varme som følgje av dette angrepet og det førre, skriv Zelenskyj i eit innlegg på X.\n\nDen ukrainske presidenten legg til at Russland skaut elleve ballistiske missil, inkludert missil laga av Nord-Korea, og fleire titals dronar mot energianlegg natt til laurdag og utover dagen.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
-      "excerpt": "Kort tid etter at den første av tre planlagde våpenkviler var over, påførte russiske angrep store skadar på infrastrukturen i hovudstaden i Ukraina, ifølgje president Volodymyr Zelenskyj.\n\n– Kraftverk, straumnettet og éin av pumpestasjonane som forsyner Kyiv med vatn, vart trefte. Minst 3000...",
-      "image": "https://images.unsplash.com/photo-1683797468338-5b6a0cf758f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzMTAzOTV8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/mange-utan-straum-i-ukraina-1.18098442",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-26T18:39:55.734Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798310394138.066,
-      "title": "Fleire drepne i israelske angrep i Gaza",
-      "slug": "fleire-drepne-i-israelske-angrep-i-gaza",
-      "content": "Minst åtte palestinarar er drepne i israelske angrep på Gazastripa andre juledag, ifølge det palestinske sivilforsvaret.\n\nMinst 70 palestinarar er drepne i angrep etter at Gadi Eisenkot tok over som statsminister i Israel 10. desember, ifølge palestinske helsestyresmaktene.\n\nDen israelske hæren seier angrepet laurdag var retta mot palestinarar som kryssa den gule linja som Israel oppretta for å skilje ut den delen av Gaza som er okkupert av israelske styrkar frå resten av Gazastripa.\n\nKrigen i Gaza\n\nKonflikten mellom Israel og Hamas eskalerte etter angrepet fra Hamas 7. oktober 2023. Siden har Israel ført krig mot Gaza, hvor Hamas regjerer. Over 65.000 palestinere er drept, og FN har slått alarm om katastrofal sult i Gaza.",
-      "excerpt": "Minst åtte palestinarar er drepne i israelske angrep på Gazastripa andre juledag, ifølge det palestinske sivilforsvaret.\n\nMinst 70 palestinarar er drepne i angrep etter at Gadi Eisenkot tok over som statsminister i Israel 10. desember, ifølge palestinske helsestyresmaktene.\n\nDen israelske hæren...",
-      "image": "https://images.unsplash.com/photo-1731779455735-7b9675d9e028?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzMTAzOTR8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/fleire-drepne-i-israelske-angrep-i-gaza-1.18098435",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-26T18:39:54.138Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4712,
+    "totalFetched": 4715,
     "totalPublished": 77,
-    "lastFetch": "2026-12-31T11:58:27.592Z",
+    "lastFetch": "2026-12-31T19:44:42.233Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
