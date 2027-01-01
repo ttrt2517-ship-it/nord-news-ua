@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1798795531290.0623,
+      "title": "Flest omkomne fotgjengere på ti år",
+      "slug": "flest-omkomne-fotgjengere-p-ti-r",
+      "content": "109 personer mistet livet på norske veier i 2026, og fotgjengere og syklister er spesielt utsatt, viser oppsummeringen av fjoråret fra Statens vegvesen.\n\n15 fotgjengere omkom langs veiene, det høyeste tallet siden 2016.\n\n– Når nesten én av fire som omkommer i trafikken, er fotgjenger, syklist eller kjører elsparkesykkel, må vi ta det på største alvor, sier vegdirektør Ingrid Dahl Hovland i Statens vegvesen.\n\nSamtidig omkom ingen på moped eller i tungbil i fjor – et tegn på at null er mulig.\n\nTrafikkulykker\n\nTil og med september 2025 har 89 personer omkommet i trafikkulykker i Norge. Det viser statistikk fra Trygg Trafikk.",
+      "excerpt": "109 personer mistet livet på norske veier i 2026, og fotgjengere og syklister er spesielt utsatt, viser oppsummeringen av fjoråret fra Statens vegvesen.\n\n15 fotgjengere omkom langs veiene, det høyeste tallet siden 2016.\n\n– Når nesten én av fire som omkommer i trafikken, er fotgjenger, syklist eller...",
+      "image": "https://images.unsplash.com/photo-1584300789093-877b1718f9dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3OTU1MzF8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/flest-omkomne-fotgjengere-pa-ti-ar-1.18099196",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2027-01-01T09:25:31.290Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798795529640.7756,
+      "title": "Ukrainske myndigheter: Seks drept under nyttårsvåpenhvilen",
+      "slug": "ukrainske-myndigheter-seks-drept-under-nyttrsvpenhvilen",
+      "content": "Seks sivile er drept og 15 personer er såret i russiske angrep siden starten av en våpenhvile 30. desember, melder Ukrainas generalstab fredag.\n\nUkraina har registrert 4.681 droneangrep, 990 tilfeller av beskytning og 55 angrepsaksjoner i løpet av fredsperioden, ifølge Reuters.\n\nTorsdag sa Russland at de overholdt våpenhvilen og anklaget Ukraina for brudd i flere sektorer langs frontlinjen.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
+      "excerpt": "Seks sivile er drept og 15 personer er såret i russiske angrep siden starten av en våpenhvile 30. desember, melder Ukrainas generalstab fredag.\n\nUkraina har registrert 4.681 droneangrep, 990 tilfeller av beskytning og 55 angrepsaksjoner i løpet av fredsperioden, ifølge Reuters.\n\nTorsdag sa Russland...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/ukrainske-myndigheter_-seks-drept-under-nyttarsvapenhvilen-1.18099197",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2027-01-01T09:25:29.640Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798795528102.0974,
+      "title": "Nyttårsbarnet født i Trondheim klokken 00.01",
+      "slug": "nyttrsbarnet-fdt-i-trondheim-klokken-0001",
+      "content": "– Det ble født et barn hos oss klokken 00.01. Det var kjempegøy, sier helsesekretær Ann-Kristin Brattset ved fødeavdelingen på St. Olavs hospital i Trondheim til TV 2.\n\nNyttårsbarnet i Agder kom til verden i Arendal 12 minutter inn i det nye året.\n\nI hovedstaden ble det første 2027-barnet født 00.35.",
+      "excerpt": "– Det ble født et barn hos oss klokken 00.01. Det var kjempegøy, sier helsesekretær Ann-Kristin Brattset ved fødeavdelingen på St. Olavs hospital i Trondheim til TV 2.\n\nNyttårsbarnet i Agder kom til verden i Arendal 12 minutter inn i det nye året.\n\nI hovedstaden ble det første 2027-barnet født...",
+      "image": "https://images.unsplash.com/photo-1794224336218-d38492ae940a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3OTU1Mjh8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/nyttarsbarnet-fodt-i-trondheim-klokken-00.01-1.18099201",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2027-01-01T09:25:28.102Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798766072431.466,
       "title": "Politiet: Tenåring påkjørt av beltevogn i Flesberg",
       "slug": "politiet-tenring-pkjrt-av-beltevogn-i-flesberg",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-27T12:48:15.509Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1798375693900.4524,
-      "title": "Fire drept i russiske angrep mot Ukraina",
-      "slug": "fire-drept-i-russiske-angrep-mot-ukraina",
-      "content": "Minst fire mennesker ble drept i russiske angrep mot Ukraina natt til søndag. Det sier Ukrainas president Volodomyr Zelenskyj.\n\nRussland har den siste uken satt inn 1750 angrepsdroner, omtrent 1000 fjernstyrte bomber og 87 missiler, hvorav halvparten skal ha vært ballistiske, ifølge presidenten. Dette på tross av at det var en to dager lang våpenhvile i jula.\n\nDet er planlagt to ytterligere våpenhviler i de kommende ukene. Først over nyttårsdagene, og så 6. og 7. januar, når Russland feirer jul.\n\nKrigen i Ukraina\n\nRussland invaderte Krim og deler av fylkene Luhansk og Donetsk i Øst-Ukraina i 2014. 24. februar 2022 gikk Russland til fullskala invasjon. Krigen medfører store militære tap og rammer sivile hardt.",
-      "excerpt": "Minst fire mennesker ble drept i russiske angrep mot Ukraina natt til søndag. Det sier Ukrainas president Volodomyr Zelenskyj.\n\nRussland har den siste uken satt inn 1750 angrepsdroner, omtrent 1000 fjernstyrte bomber og 87 missiler, hvorav halvparten skal ha vært ballistiske, ifølge presidenten....",
-      "image": "https://images.unsplash.com/photo-1652811231377-bc544af0d6b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTgzNzU2OTN8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/fire-drept-i-russiske-angrep-mot-ukraina-1.18098510",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-27T12:48:13.900Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798346816504.2126,
-      "title": "Kraftig boligbrann i Søndeled",
-      "slug": "kraftig-boligbrann-i-sndeled",
-      "content": "Nødetatene har rykket ut til melding om brann i bolig i Søndeled i Risør kommune lørdag kveld. Boligen skal overtent, melder Agder politidistrikt klokken 23.00.\n\nEn halv time senere blir det rapportert om at bygget har rast sammen.\n\n– Foreløpige opplysninger gitt til politiet tilsier at det ikke skal ha vært personer til stedet i bygningen, melder operasjonsleder André Mørch.",
-      "excerpt": "Nødetatene har rykket ut til melding om brann i bolig i Søndeled i Risør kommune lørdag kveld. Boligen skal overtent, melder Agder politidistrikt klokken 23.00.\n\nEn halv time senere blir det rapportert om at bygget har rast sammen.\n\n– Foreløpige opplysninger gitt til politiet tilsier at det ikke...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/kraftig-boligbrann-i-sondeled--1.18098485",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-27T04:46:56.504Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798346814874.784,
-      "title": "Bilfører fløyet til sykehus etter utforkjøring i Gildeskål",
-      "slug": "bilfrer-flyet-til-sykehus-etter-utforkjring-i-gildeskl",
-      "content": "En bilfører er sendt til sykehus for undersøkelser med redningshelikopter etter en trafikkulykke i Gildeskål kommune i Nordland natt til søndag.\n\nBilen hadde havnet ut av veien og gått rundt på taket.\n\nEt kjørefelt er stengt på stedet og politiet avhører vitner, melder operasjonsleder Thomas Jarnæs Coe i Nordland politidistrikt.",
-      "excerpt": "En bilfører er sendt til sykehus for undersøkelser med redningshelikopter etter en trafikkulykke i Gildeskål kommune i Nordland natt til søndag.\n\nBilen hadde havnet ut av veien og gått rundt på taket.\n\nEt kjørefelt er stengt på stedet og politiet avhører vitner, melder operasjonsleder Thomas Jarnæs...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/bilforer-floyet-til-sykehus-etter-utforkjoring-i-gildeskal-1.18098488",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-27T04:46:54.874Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4718,
+    "totalFetched": 4721,
     "totalPublished": 77,
-    "lastFetch": "2027-01-01T01:14:34.263Z",
+    "lastFetch": "2027-01-01T09:25:32.661Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
