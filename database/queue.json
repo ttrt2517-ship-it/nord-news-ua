@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1798766072431.466,
+      "title": "Politiet: Tenåring påkjørt av beltevogn i Flesberg",
+      "slug": "politiet-tenring-pkjrt-av-beltevogn-i-flesberg",
+      "content": "En gutt i tenårene er alvorlig skadet etter en ulykke i Flesberg i Buskerud, opplyser Sør-Øst politidistrikt.\n\n– Det blir beskrevet som alvorlig personskade, og han er nå ivaretatt av helsevesenet og hentet av luftambulanse, sier operasjonsleder Roger Aaser i Sør-Øst politidistrikt til NRK.\n\nPolitiet vet foreløpig ikke hvordan ulykken skjedde eller om det var noen vitner til stede.\n\nPolitiet meldte om ulykken klokken 23.20 torsdag kveld.",
+      "excerpt": "En gutt i tenårene er alvorlig skadet etter en ulykke i Flesberg i Buskerud, opplyser Sør-Øst politidistrikt.\n\n– Det blir beskrevet som alvorlig personskade, og han er nå ivaretatt av helsevesenet og hentet av luftambulanse, sier operasjonsleder Roger Aaser i Sør-Øst politidistrikt til...",
+      "image": "https://images.unsplash.com/photo-1611053307699-5f74280c0d68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NjYwNzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/politiet_-tenaring_pakjort-av-beltevogn-i-flesberg-1.18099162",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2027-01-01T01:14:32.432Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798766070608.4705,
+      "title": "Rakett skal ha startet brann i hustak i Kongsvinger",
+      "slug": "rakett-skal-ha-startet-brann-i-hustak-i-kongsvinger",
+      "content": "Årsaken til brannen skal være en nyttårsrakett som traff huset, melder Innlandet politidistrikt.\n\nBrannvesenet har ikke kontroll på brannen, opplyste politiet til NRK rundt klokken 23.50 nyttårsaften.",
+      "excerpt": "Årsaken til brannen skal være en nyttårsrakett som traff huset, melder Innlandet politidistrikt.\n\nBrannvesenet har ikke kontroll på brannen, opplyste politiet til NRK rundt klokken 23.50 nyttårsaften.",
+      "image": "https://images.unsplash.com/photo-1639471198706-124105441bda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NjYwNzB8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/rakett-skal-ha-startet-brann-i-hustak-i-kongsvinger-1.18099163",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2027-01-01T01:14:30.608Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798766068865.2166,
+      "title": "Ber foreldre hente ungdommer i Lillestrøm",
+      "slug": "ber-foreldre-hente-ungdommer-i-lillestrm",
+      "content": "Flere hundre ungdommer skal ha vært samlet i Sørumsparken i Lillestrøm nyttårsaften. Politiet ber foreldrene hente dem.\n\n– Det meldes om en del mindreårige som skyter opp fyrverkeri uvørent. Det skaper en del farlige situasjoner, skriver operasjonsleder Shervin Jahromi i Øst politidistrikt i politiloggen.",
+      "excerpt": "Flere hundre ungdommer skal ha vært samlet i Sørumsparken i Lillestrøm nyttårsaften. Politiet ber foreldrene hente dem.\n\n– Det meldes om en del mindreårige som skyter opp fyrverkeri uvørent. Det skaper en del farlige situasjoner, skriver operasjonsleder Shervin Jahromi i Øst politidistrikt i...",
+      "image": "https://images.unsplash.com/photo-1780857774274-079152a315f8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg3NjYwNjh8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/ber-foreldre-hente-ungdommer-i-lillestrom-1.18099165",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2027-01-01T01:14:28.865Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798746280789.2012,
       "title": "Barn skal være drept av russisk angrep i Kharkiv",
       "slug": "barn-skal-vre-drept-av-russisk-angrep-i-kharkiv",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-27T04:46:54.874Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1798346813235.3545,
-      "title": "Brann på oljetankskip i Persiabukta",
-      "slug": "brann-p-oljetankskip-i-persiabukta",
-      "content": "Hovedredningssentralen har fått melding om brann på en oljetanker som befinner seg i Persiabukta.\n\nHRS mottok nødmelding klokken 01.18 natt til søndag fra skipet SPM Colossus om brann og eksplosjon om bord.\n\n– Klokken 01.50 får HRS oppdatert om at brann på skipets dekk er slukket, men at det fremdeles kommer røyk fra motorrom. Skipet har mistet fremdrift. HRS er i kontakt med våre samarbeidsparter i området, opplyser redningsleder Asbjørn Viste i Hovedredningssentralen.\n\nHRS hadde ved 03-tiden ikke fått informasjon om status på personene på skipet.\n\nHovedredningssentralen i Norge kan, i likhet med tilsvarende tjenester i andre land, motta nødmeldinger fra skip som trenger assistanse selv i farvann langt unna.",
-      "excerpt": "Hovedredningssentralen har fått melding om brann på en oljetanker som befinner seg i Persiabukta.\n\nHRS mottok nødmelding klokken 01.18 natt til søndag fra skipet SPM Colossus om brann og eksplosjon om bord.\n\n– Klokken 01.50 får HRS oppdatert om at brann på skipets dekk er slukket, men at det...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/brann-pa-oljetankskip-i-persiabukta-1.18098492",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-27T04:46:53.236Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798327562630.3855,
-      "title": "Israel hevder å ha drept Hizbollah-topp i Libanon",
-      "slug": "israel-hevder-ha-drept-hizbollahtopp-i-libanon",
-      "content": "Den israelske hæren opplyser å ha drept en av lederne i Hizbollah-militsen, men har ikke navngitt vedkommende.\n\nMålet for det israelske angrepet var ifølge The Times of Israel Hizbollahs militære stabssjef Bilal Abu Issa.\n\nLørdagens angrep var rettet mot Dohat al-Hoss, et boligområde sørøst for Beirut.\n\nDet er ikke bekreftet at Abu Issa ble drept i angrepet, men han er i så fall den siste i rekken av militære ledere i Hizbollah som er drept av Israel de siste årene.\n\nAbu Issa overtok som militær stabssjef i november 2025 da forgjengeren Haytham Ali Tabatabai ble drept.\n\nLibanon og Israel\n\nAngrepene mellom Israel og Hizbollah i Libanon har økt etter angrepet mot Israel 7. oktober 2023. Etter personsøkerangrepet i september har det vært daglige rakettangrep i grenseområdene. Den 27. november trådte en midlertidig våpenhvile i kraft.",
-      "excerpt": "Den israelske hæren opplyser å ha drept en av lederne i Hizbollah-militsen, men har ikke navngitt vedkommende.\n\nMålet for det israelske angrepet var ifølge The Times of Israel Hizbollahs militære stabssjef Bilal Abu Issa.\n\nLørdagens angrep var rettet mot Dohat al-Hoss, et boligområde sørøst for...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/israel-hevder-a-ha-drept-hizbollah-topp-i-libanon-1.18098479",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-26T23:26:02.630Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798327560923.8245,
-      "title": "Demonstrasjoner mot Israels nye regjering i Tel Aviv",
-      "slug": "demonstrasjoner-mot-israels-nye-regjering-i-tel-aviv",
-      "content": "Flere israelske politibetjenter ble skadet i voldsomme sammenstøt med demonstranter i Tel Aviv lørdag kveld. Det pågår store protester mot Gadi Eisenkots regjering, som politiet hevder er arrangert av tilhengere av tidligere statsminister Benjamin Netanyahu.",
-      "excerpt": "Flere israelske politibetjenter ble skadet i voldsomme sammenstøt med demonstranter i Tel Aviv lørdag kveld. Det pågår store protester mot Gadi Eisenkots regjering, som politiet hevder er arrangert av tilhengere av tidligere statsminister Benjamin Netanyahu.",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/demonstrasjoner-mot-israels-nye-regjering-i-tel-aviv-1.18098482",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-26T23:26:00.923Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4715,
+    "totalFetched": 4718,
     "totalPublished": 77,
-    "lastFetch": "2026-12-31T19:44:42.233Z",
+    "lastFetch": "2027-01-01T01:14:34.263Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
