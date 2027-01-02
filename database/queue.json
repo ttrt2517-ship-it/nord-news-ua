@@ -1,6 +1,45 @@
 {
   "articles": [
     {
+      "id": 1798866923064.775,
+      "title": "Iransk statlig TV: Tidligere atomforhandler drept",
+      "slug": "iransk-statlig-tv-tidligere-atomforhandler-drept",
+      "content": "Saeed Jalili er drept i angrepene på Iran, ifølge iransk statlig TV. Sønnen hans er også død, mens hans kone er innlagt på sykehus med alvorlige skader, ifølge Tasnim og IRBI.\n\nJalili var en fremtredende konservativ politiker og sikkerhetsrådgiver i Iran.Han fungerte som representant for øverste leder i Irans øverste nasjonale sikkerhetsråd.\n\nHan har tidligere vært Irans sjefsforhandler for atomspørsmål og har stilt som presidentkandidat ved flere anledninger.\n\nForholdet Iran – USA\n\nSiden USA og Israel gikk til angrep mot Iran 28. februar 2026, har krigen herjet i landet og flere områder i Midtøsten. Iran svarte med å blant annet blokkere Hormuzstredet. Natt til 2. januar 2027 angrep Israel og USA nok en gang Iran.",
+      "excerpt": "Saeed Jalili er drept i angrepene på Iran, ifølge iransk statlig TV. Sønnen hans er også død, mens hans kone er innlagt på sykehus med alvorlige skader, ifølge Tasnim og IRBI.\n\nJalili var en fremtredende konservativ politiker og sikkerhetsrådgiver i Iran.Han fungerte som representant for øverste...",
+      "image": "https://images.unsplash.com/photo-1660587959651-ea8e29dbad22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg4NjY5MjN8&ixlib=rb-4.1.0&q=80&w=1080",
+      "original_url": "https://www.nrk.no/nyheter/iransk-statlig-tv__tidligere-atomforhandler-drept-1.18099230",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2027-01-02T05:15:23.064Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798866921473.9988,
+      "title": "Brann i tankskip utenfor Hirtshals",
+      "slug": "brann-i-tankskip-utenfor-hirtshals",
+      "content": "Det brenner i et tankskip i Skagerrak utenfor Hirtshals natt til lørdag, melder danske TV2 Nord.\n\nFlere besetningsmedlemmer er hentet i land, men noen står fortsatt fast på skipet, som ligger drøyt 30 kilometer fra land, skriver kanalen. Det pågår en redningsaksjon i området, og evakueringen av besetningen fortsetter.\n\nEtter det TV2 Nord kjenner til er det snakk om tankskipet Aviva, som er registrert på Marshalløyene i Stillehavet og som er på vei fra Nederland til russiske Kaliningrad med olje eller diesel. En dansk redningsskøyte er på plass i området. (NTB)",
+      "excerpt": "Det brenner i et tankskip i Skagerrak utenfor Hirtshals natt til lørdag, melder danske TV2 Nord.\n\nFlere besetningsmedlemmer er hentet i land, men noen står fortsatt fast på skipet, som ligger drøyt 30 kilometer fra land, skriver kanalen. Det pågår en redningsaksjon i området, og evakueringen av...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/brann-i-tankskip-utenfor-hirtshals-1.18099233",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2027-01-02T05:15:21.473Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
+      "id": 1798866919987.827,
+      "title": "Atomanlegg skal være angrepet i Iran",
+      "slug": "atomanlegg-skal-vre-angrepet-i-iran",
+      "content": "Atomanlegget Fordow i Iran har blitt angrepet, ifølge Irans atomenergiorganisasjon (AEOI).\n\nDet er ingen fare for radioaktiv forurensing, ifølge AEOI.\n\nAnlegget Fordow ligger langt under bakken og er strengt hemmelig. Fordow-anlegget omtales som det viktigste for Irans atomprogram og arbeidet med å anrike uran.\n\nForholdet Iran – USA\n\nSiden USA og Israel gikk til angrep mot Iran 28. februar 2026, har krigen herjet i landet og flere områder i Midtøsten. Iran svarte med å blant annet blokkere Hormuzstredet. Natt til 2. januar 2027 angrep Israel og USA nok en gang Iran.",
+      "excerpt": "Atomanlegget Fordow i Iran har blitt angrepet, ifølge Irans atomenergiorganisasjon (AEOI).\n\nDet er ingen fare for radioaktiv forurensing, ifølge AEOI.\n\nAnlegget Fordow ligger langt under bakken og er strengt hemmelig. Fordow-anlegget omtales som det viktigste for Irans atomprogram og arbeidet med å...",
+      "image": null,
+      "original_url": "https://www.nrk.no/nyheter/atomanlegg-skal-vaere-angrepet-i-iran-1.18099237",
+      "source_name": "NRK Nyheter",
+      "fetched_at": "2027-01-02T05:15:19.987Z",
+      "published_at": null,
+      "status": "pending"
+    },
+    {
       "id": 1798846057055.051,
       "title": "Norwegians don&#039;t say &#039;please&#039; but does that make them rude?",
       "slug": "norwegians-don039t-say-039please039-but-does-that-make-them-",
@@ -610,51 +649,12 @@
       "fetched_at": "2026-12-27T23:31:51.259Z",
       "published_at": null,
       "status": "pending"
-    },
-    {
-      "id": 1798414309681.4468,
-      "title": "En person til sykehus etter ulykke med ATV",
-      "slug": "en-person-til-sykehus-etter-ulykke-med-atv",
-      "content": "Søndag kveld rykket nødetatene ut etter trafikkulykke med ATV i Ringebu i Innlandet.\n\n– En person er kjørt til sykehus med ukjent skadegrad, en annen person fremstår uskadd, melder operasjonsleder Vidar Flokenes i Innlandet politidistrikt.",
-      "excerpt": "Søndag kveld rykket nødetatene ut etter trafikkulykke med ATV i Ringebu i Innlandet.\n\n– En person er kjørt til sykehus med ukjent skadegrad, en annen person fremstår uskadd, melder operasjonsleder Vidar Flokenes i Innlandet politidistrikt.",
-      "image": "https://images.unsplash.com/photo-1698083781385-a8a7069c5cae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4OTY3NDF8MHwxfHJhbmRvbXx8fHx8fHx8fDE3OTg0MTQzMDl8&ixlib=rb-4.1.0&q=80&w=1080",
-      "original_url": "https://www.nrk.no/nyheter/en-person-til-sykehus-etter-ulykke-med-atv--1.18098587",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-27T23:31:49.681Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798414308119.0945,
-      "title": "Trump snur om databrikkelov: Vil ikke signere",
-      "slug": "trump-snur-om-databrikkelov-vil-ikke-signere",
-      "content": "USAs president Donald Trump vil likevel ikke signere et lovforslag som strammer inn eksporten av avanserte databrikker til Kina. Men han stanser det heller ikke, og lar lovverket Kongressen har vedtatt, bli lov.\n\n– Jeg kommer ikke til å signere Export Controls Modernization Act of 2026 fordi den ikke er nødvendig og gjør alvorlig skade på forholdet vårt til Kina, skriver Trump på Truth Social søndag kveld.\n\nHan mener lovverket er «feilslått» og «farlig» for nasjonal sikkerhet, til tross for bred støtte i Kongressen.\n\nTrump advarer om at loven vil ramme USA hardt, og peker spesielt på bøndene, legemiddelprodusentene og skattebetalerne. Han frykter også at den kan få Kina til å fremskynde egen produksjon av brikker.\n\n– For en uke siden hadde vi det beste forholdet til Kina i historien vår. Nå er alt det skylt bort på grunn av denne fiendtlige og fornærmende loven, skriver Trump.",
-      "excerpt": "USAs president Donald Trump vil likevel ikke signere et lovforslag som strammer inn eksporten av avanserte databrikker til Kina. Men han stanser det heller ikke, og lar lovverket Kongressen har vedtatt, bli lov.\n\n– Jeg kommer ikke til å signere Export Controls Modernization Act of 2026 fordi den...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/trump-snur-om-databrikkelov_-vil-ikke-signere--1.18098588",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-27T23:31:48.119Z",
-      "published_at": null,
-      "status": "pending"
-    },
-    {
-      "id": 1798397031048.3418,
-      "title": "Elleve drept i angrep i Jemen",
-      "slug": "elleve-drept-i-angrep-i-jemen",
-      "content": "Elleve er drept og 21 er såret i Jemen i det som ifølge houthi-drevet TV var et saudiarabisk angrep mot et marked i regionen Taiz.\n\nSaudi-Arabia har foreløpig ikke besvart Reuters' henvendelse om en kommentar. Tidligere har de uttalt at den saudiledede koalisjonen som kriger mot den Iran-allierte houthi-militsen tar alle mulige grep for å unngå sivile dødsfall.\n\nJemen\n\nDen blodige borgerkrigen i Jemen startet i 2014 da Houthi-geriljaen tok hovedstaden Sana. Det førte til at en koalisjon ledet av Saudi-Arabia intervenerte for å støtte den internasjonalt anerkjente regjeringen.",
-      "excerpt": "Elleve er drept og 21 er såret i Jemen i det som ifølge houthi-drevet TV var et saudiarabisk angrep mot et marked i regionen Taiz.\n\nSaudi-Arabia har foreløpig ikke besvart Reuters' henvendelse om en kommentar. Tidligere har de uttalt at den saudiledede koalisjonen som kriger mot den Iran-allierte...",
-      "image": null,
-      "original_url": "https://www.nrk.no/nyheter/elleve-drept-i-angrep-i-jemen-1.18098567",
-      "source_name": "NRK Nyheter",
-      "fetched_at": "2026-12-27T18:43:51.048Z",
-      "published_at": null,
-      "status": "pending"
     }
   ],
   "stats": {
-    "totalFetched": 4723,
+    "totalFetched": 4726,
     "totalPublished": 77,
-    "lastFetch": "2027-01-01T23:27:38.056Z",
+    "lastFetch": "2027-01-02T05:15:24.362Z",
     "lastPublish": "2026-04-06T22:03:52.808Z"
   }
 }
